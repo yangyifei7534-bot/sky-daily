@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 12:25:39",
+ "generated_at": "2026-11-29 22:35:08",
  "today": "2026-11-29",
  "sources": [
   {
@@ -14,13 +14,12 @@
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12237100.html",
+   "list_label": "《光·遇》11.29每日任务攻略.",
    "ok": true,
-   "updated": "2026-11-28 09:40:18",
-   "content_date": "2026-11-28",
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "updated": null,
+   "content_date": null,
+   "error": ""
   },
   {
    "key": "B",
@@ -33,10 +32,7 @@
    "stale": true
   }
  ],
- "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "9game 九游 本次抓取失败，已沿用上次数据（2026-11-28），等下次运行自动恢复"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
@@ -66,43 +62,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「点燃20根蜡烛」"
+     "v": "1、「在水母上恢复能量」完全耗空能量后靠近可回能水母"
     },
     {
      "t": "text",
-     "v": "2、「向一位朋友招手」面向好友做招手动作"
+     "v": "2、「净化10株黑暗植物」烧10瓣花"
     },
     {
      "t": "text",
-     "v": "3、「和朋友击掌」字面意义，也可和集结季向导完成"
+     "v": "3、「向一位朋友招手」面向好友做招手动作"
     },
     {
      "t": "text",
-     "v": "4、「在远古战场"
-    },
-    {
-     "t": "text",
-     "v": "冥想"
-    },
-    {
-     "t": "text",
-     "v": "」暮土终点图，大花左前方高耸石碑下"
+     "v": "4、「在禁阁重温先祖的美好回忆」禁阁三层"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/e9de913cd45e45c3896438f8f1335858.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/f240b2ace06d45e984d6954625f34594.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/9e5db67bea9b43babc4bfbebad48b1ee.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/dca058131e084d75ad51e2fbc63f8bba.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/4bd68ee731424116a065c723799ae2d9.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/0e17ad40c3454f239091b7c2295e770a.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/be6bcf358961473f8a1eb46b31a8023e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/b8c4b3ebed9145e8ac04ec460251e0df.png"
     }
    ],
    "src": "C"
@@ -112,7 +100,23 @@
    "blocks": [
     {
      "t": "text",
-     "v": "今日无落石"
+     "v": "位置:雨林8/8"
+    },
+    {
+     "t": "text",
+     "v": "性质:红石"
+    },
+    {
+     "t": "text",
+     "v": "时间:7:08-8:00、13:08-14:00、19:08-20:00"
+    },
+    {
+     "t": "text",
+     "v": "注:时装节公告写了每周日21点也会有一场红石，个人猜测是需要版本更新的，因此暂时还是写3场的时间"
+    },
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/b8d25ab1e8bc4878af544c9a841b712f.png"
     }
    ],
    "src": "C"
@@ -122,15 +126,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "魔法工坊［遇境/"
-    },
-    {
-     "t": "text",
-     "v": "方舟"
-    },
-    {
-     "t": "text",
-     "v": "/云巢魔法商店]  常规"
+     "v": "魔法工坊［遇境/方舟/云巢魔法商店]  常规"
     },
     {
      "t": "text",
@@ -138,19 +134,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周六）长大成人、返老还童"
+     "v": "魔法:（每周日）绚丽彩虹、体型重塑"
     },
     {
      "t": "text",
-     "v": "筑巢工坊"
-    },
-    {
-     "t": "text",
-     "v": "家具"
-    },
-    {
-     "t": "text",
-     "v": "柜台每周一刷新，距离下次刷新还1天23小时59分。本周家具（每13周为一轮，这是第6/13周）:转角沙发（25白）、方形茶台（23心）、三角壁灯（8红）、半圆小地毯（23白）、【新增】致梵高玻璃罩灯（14白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还0天23小时59分。本周家具（每13周为一轮，这是第6/13周）:转角沙发（25白）、方形茶台（23心）、三角壁灯（8红）、半圆小地毯（23白）、【新增】致梵高玻璃罩灯（14白）"
     }
    ],
    "src": "C"
@@ -160,11 +148,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "暮土"
+     "v": "禁阁"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/21f1175601654a01b7d3b10431802b58.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/fe694603bd7540569415c9a790aa71cc.png"
     }
    ],
    "src": "C"
@@ -174,19 +162,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "云野"
-    },
-    {
-     "t": "text",
-     "v": "雨林"
-    },
-    {
-     "t": "text",
-     "v": "暮土"
+     "v": "雨林暮土禁阁"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/5e256159d0dd4d54a2f1f33cebf96768.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/83479b4318ba42629a0d48c1d55ba932.png"
     }
    ],
    "src": "C"
@@ -212,7 +192,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/bf34cb27210b41498231b269f7ada582.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/8022b39715f54480a15c3d084e7d31cc.png"
     },
     {
      "t": "text",
@@ -220,7 +200,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/a0493c5ab9a74912a7daa19991f6c8ab.gif"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/dd6268e4db9f4a6d8db4ac94cf07841c.gif"
     }
    ],
    "src": "C"
@@ -238,15 +218,7 @@
     },
     {
      "t": "text",
-     "v": "先祖收集：无需收集，遇境衣柜前/云巢"
-    },
-    {
-     "t": "text",
-     "v": "活动"
-    },
-    {
-     "t": "text",
-     "v": "告示板附近点击带有归巢季图标的背包传送到活动场景即可兑换"
+     "v": "先祖收集：无需收集，遇境衣柜前/云巢活动告示板附近点击带有归巢季图标的背包传送到活动场景即可兑换"
     },
     {
      "t": "text",
@@ -254,7 +226,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/92413c86eb064cd789c49691ff779828.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/bb84593c239449d0a1bce705bbf78d8f.png"
     }
    ],
    "src": "C"
@@ -264,7 +236,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/28/4c61cc0c8c2c4cbe9d5e3b66797cf72c.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/11/29/bf7db1aed9914b2a8e5b76a901e22859.png"
     }
    ],
    "src": "C"
