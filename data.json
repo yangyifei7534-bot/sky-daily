@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-01 06:43:08",
- "today": "2026-12-01",
+ "generated_at": "2026-12-02 04:10:34",
+ "today": "2026-12-02",
  "sources": [
   {
    "key": "A",
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2026年11月30日 14:14:41",
-   "content_date": "2026-11-30",
+   "updated": "2026年12月01日 22:20:17",
+   "content_date": "2026-12-01",
    "error": "",
    "stale": true
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/12240882.html",
-   "list_label": "《光·遇》12.1每日任务攻略！",
+   "url": "https://www.9game.cn/skygy/12243895.html",
+   "list_label": "《光·遇》12.2每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
@@ -34,7 +34,7 @@
   }
  ],
  "warnings": [
-  "SkyDailyInfo 的内容日期是 2026-11-30，不是今天"
+  "SkyDailyInfo 的内容日期是 2026-12-01，不是今天"
  ],
  "sections": [
   {
@@ -42,19 +42,19 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1. 向一位朋友做个动作"
+     "v": "1. 在荧光森林捕捉浮动的光点"
     },
     {
      "t": "text",
-     "v": "2. 收集30点烛火"
+     "v": "2. 拯救一只被黑暗藤蔓困住的遥鲲"
     },
     {
      "t": "text",
-     "v": "3. 和朋友击掌"
+     "v": "3. 和陌生人一起坐在长凳上"
     },
     {
      "t": "text",
-     "v": "4. 帮助翻滚捣蛋鬼"
+     "v": "4. 帮助躲猫猫拓荒者"
     }
    ],
    "kind": "tasks",
@@ -65,35 +65,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「在荧光森林捕捉浮动光点」在雨林蘑菇图找到带拖尾的光球，触碰三枚光球即可"
+     "v": "1、「收集蓝色光芒」霞谷溜冰场水底"
     },
     {
      "t": "text",
-     "v": "2、「拯救一只遥鲲」烧掉困住遥鲲的花"
+     "v": "2、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
     },
     {
      "t": "text",
-     "v": "3、「和陌生人坐在长椅上」字面意义"
+     "v": "3、「净化10株黑暗植物」烧10瓣花"
     },
     {
      "t": "text",
-     "v": "4、「随性拓荒者在密林遗迹需要一些帮助」需先收集雨林蘑菇图常驻先祖随性拓荒者；前往雨林水母图左边分叉路高塔小金人下方找到先祖开启任务，随后靠近旁边大树干凹槽内的先祖即可完成"
+     "v": "4、「在霞谷重温先祖的美好回忆」梦想季先祖\"熊抱雪人\"，位于霞谷圆梦村向导先祖对面房子堆中间"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/49c3607dea5e4daa8187e6ec1abf2502.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/052eefb7fb544881b17a1e3a5fa24b8f.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/39215c2b08f14e2a97b493d0006172d7.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/d71134f2877242c582ea1a8b2fe9037e.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/27926d3ee48a46a1a2bf1ec6e6aecbd9.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/ef22620b59dc479f81bedfc03c98d847.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/3eab4335d68f4f85a73184e8086ab690.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/0487d5f69bb447f4a476112ce7bc7fc1.png"
     }
    ],
    "src": "C"
@@ -103,19 +103,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:暮土图一"
-    },
-    {
-     "t": "text",
-     "v": "性质:黑石"
-    },
-    {
-     "t": "text",
-     "v": "时间:9:08-10:00、14:08-15:00、19:08-20:00"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/252d7686d0864da2989d69a991033ed0.png"
+     "v": "今日无落石"
     }
    ],
    "src": "C"
@@ -133,11 +121,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周二）光能药剂"
+     "v": "魔法:（每周三）璀璨之星"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还5天23小时59分。本周家具（每13周为一轮，这是第7/13周）:宽单人沙发（20白）、长形茶台（33心）、浴桶（25心）、方框中地毯（40白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还4天23小时59分。本周家具（每13周为一轮，这是第7/13周）:宽单人沙发（20白）、长形茶台（33心）、浴桶（25心）、方框中地毯（40白）"
     }
    ],
    "src": "C"
@@ -147,11 +135,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "雨林"
+     "v": "霞谷"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/94d9f0423fed41f896582ba4c17be8c9.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/93cdef1962ee417aa208efd9a593000b.png"
     }
    ],
    "src": "C"
@@ -161,11 +149,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "暮土"
+     "v": "禁阁"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/5f310a01d0384aa49e8cdd7410534738.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/630c72ae52f64f7eb8bf2627f690f3e7.png"
     }
    ],
    "src": "C"
@@ -191,7 +179,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/5e5ed2b96583423fb464e3a97418e880.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/2bf9639af97d4ce08d9af651ecc90101.png"
     }
    ],
    "src": "C"
@@ -201,7 +189,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/01/bc8ddb84cc3a479cb35b2fb50237a000.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/d18d938adb6041b5a7f692092209210f.png"
     }
    ],
    "src": "C"
@@ -211,7 +199,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "天气播报：今日无碎片降落"
+     "v": "天气播报：大部分地区地区阴天多云，边陲荒漠将会有冷却碎片降落"
     }
    ],
    "src": "A"
@@ -221,11 +209,27 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 每日任务－帮助翻滚捣蛋鬼"
+     "v": "📍 每日任务-在荧光森林捕捉浮动的光点"
     },
     {
      "t": "text",
-     "v": "【每日任务－帮助翻滚捣蛋鬼】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在远古码头找到翻滚捣蛋鬼　｜　翻滚捣蛋鬼在幽光山洞需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在远古码头找到翻滚捣蛋鬼；\n2、若旅人之前已收集过该先祖，任务会显示为：翻滚捣蛋鬼在幽光山洞需要帮助"
+     "v": "【在荧光森林捕捉浮动的光点】\n1.进入雨林后，一路往前，前往静谧庭院\n2.直走穿过静谧庭院，即可到达荧光森林\n3.到达荧光森林，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引：\n今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在荧光森林捕捉浮动的光点"
+    },
+    {
+     "t": "head",
+     "v": "📍 每日任务－拯救遥鲲"
+    },
+    {
+     "t": "text",
+     "v": "【每日任务－拯救遥鲲】\n任务：拯救一只被黑暗藤蔓困住的遥鲲\n位置：密林遗迹(水母图)\n步骤：密林遗迹后往前飞，一共有两处地点\n视频指南：https://ok.166.net/gameyw-gbox/bot/205/20260818/f9876205e1571bcda01172069a5c9471cc8fde24.mp4\n今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－拯救遥鲲"
+    },
+    {
+     "t": "head",
+     "v": "📍 每日任务－帮助躲猫猫拓荒者"
+    },
+    {
+     "t": "text",
+     "v": "【每日任务－帮助躲猫猫拓荒者】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在荧光森林找到躲猫猫拓荒者　｜　躲猫猫拓荒者在密林遗迹需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在荧光森林找到躲猫猫拓荒者；\n2、若旅人之前已收集过该先祖，任务会显示为：躲猫猫拓荒者在密林遗迹需要帮助\n今日推荐：竟然还有人不知道先祖亲密度系统！点击查看https://ds.163.com/feed/69e769052286db49ab0dea0c/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.y2ztoi&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助躲猫猫拓荒者"
     },
     {
      "t": "head",
@@ -260,7 +264,7 @@
    "src": "B"
   },
   {
-   "title": "🗂️ 任务二：收集30点烛火 0/30",
+   "title": "🗂️ 任务一：在霞谷的滑行比赛中捕捉浮动的光点 0/1",
    "blocks": [
     {
      "t": "note",
@@ -272,15 +276,50 @@
     },
     {
      "t": "text",
-     "v": "1.领取任务"
+     "v": "靠近收集三个光点即可完成"
     },
     {
-     "t": "text",
-     "v": "2.靠近地图当中 点燃的蜡烛上方的烛光/净化黑暗植物后的烛光 收集30滴即可"
+     "t": "head",
+     "v": "位置：霞谷 滑行赛道"
     },
     {
      "t": "img",
-     "v": "https://img.166.net/reunionpub/1_kol_20251006_904146ea633d7507084b73346fe1b462.png"
+     "v": "https://img.166.net/reunionpub/1_kol_20260630_b66675efe26676574218ca86c2345529"
+    },
+    {
+     "t": "img",
+     "v": "https://img.166.net/reunionpub/1_kol_20260630_d5d9f422fce2fb4fcddae059706d5595"
+    },
+    {
+     "t": "img",
+     "v": "https://img.166.net/reunionpub/1_kol_20260630_0a720f2be85727f1efe5aa669f18a657"
+    }
+   ],
+   "kind": "archive",
+   "src": "B"
+  },
+  {
+   "title": "🗂️ 任务三：和陌生人一起坐在长凳上 0/1",
+   "blocks": [
+    {
+     "t": "note",
+     "v": "存档内容（素材 2026-06-30，与今日任务匹配），仅供参考"
+    },
+    {
+     "t": "text",
+     "v": "完成方法："
+    },
+    {
+     "t": "text",
+     "v": "和陌生玩家一起坐在石凳上即可完成"
+    },
+    {
+     "t": "head",
+     "v": "注：除晨岛和遇境外 其他地图大厅前均有石凳"
+    },
+    {
+     "t": "img",
+     "v": "https://img.166.net/reunionpub/1_kol_20260630_ff8f579be1febf1e09f4269958b301e0"
     }
    ],
    "kind": "archive",
