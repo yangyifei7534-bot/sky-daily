@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02 04:10:34",
- "today": "2026-12-02",
+ "generated_at": "2026-12-03 04:10:10",
+ "today": "2026-12-03",
  "sources": [
   {
    "key": "A",
@@ -15,8 +15,8 @@
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/12243895.html",
-   "list_label": "《光·遇》12.2每日任务攻略！",
+   "url": "https://www.9game.cn/skygy/12246843.html",
+   "list_label": "《光·遇》12.3每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
@@ -65,35 +65,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「收集蓝色光芒」霞谷溜冰场水底"
+     "v": "1、「在沉船冥想」暮土沉船，沉船内中间一层"
     },
     {
      "t": "text",
-     "v": "2、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
+     "v": "2、「向一位朋友招手」面向好友做招手动作"
     },
     {
      "t": "text",
-     "v": "3、「净化10株黑暗植物」烧10瓣花"
+     "v": "3、「向一位玩家鞠躬」面向任意玩家做鞠躬动作"
     },
     {
      "t": "text",
-     "v": "4、「在霞谷重温先祖的美好回忆」梦想季先祖\"熊抱雪人\"，位于霞谷圆梦村向导先祖对面房子堆中间"
+     "v": "4、「在暮土重温先祖的美好回忆」暮土一龙图正前方"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/052eefb7fb544881b17a1e3a5fa24b8f.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/03/9a5efad4ec374204b30abb613e7855a8.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/d71134f2877242c582ea1a8b2fe9037e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/03/afa6d13ad57e4377939853a6c7a1581f.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/ef22620b59dc479f81bedfc03c98d847.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/03/74638b4531c54658be99678ab04d0f43.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/0487d5f69bb447f4a476112ce7bc7fc1.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/03/dc329aad606647f98c5a1aae2f787ca5.png"
     }
    ],
    "src": "C"
@@ -113,6 +113,10 @@
    "blocks": [
     {
      "t": "text",
+     "v": "❗凌晨1点停服更新❗，时装节是更新后才开始"
+    },
+    {
+     "t": "text",
      "v": "魔法工坊［遇境/方舟/云巢魔法商店]  常规"
     },
     {
@@ -121,11 +125,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周三）璀璨之星"
+     "v": "魔法:（每周四）漂浮魔法"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还4天23小时59分。本周家具（每13周为一轮，这是第7/13周）:宽单人沙发（20白）、长形茶台（33心）、浴桶（25心）、方框中地毯（40白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还3天23小时59分。本周家具（每13周为一轮，这是第7/13周）:宽单人沙发（20白）、长形茶台（33心）、浴桶（25心）、方框中地毯（40白）"
     }
    ],
    "src": "C"
@@ -135,11 +139,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "霞谷"
+     "v": "暮土"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/93cdef1962ee417aa208efd9a593000b.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/03/4657c4a8cef54615a755571e872af6cf.png"
     }
    ],
    "src": "C"
@@ -149,37 +153,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "禁阁"
+     "v": "云野"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/630c72ae52f64f7eb8bf2627f690f3e7.png"
-    }
-   ],
-   "src": "C"
-  },
-  {
-   "title": "🎉 集体复刻",
-   "blocks": [
-    {
-     "t": "text",
-     "v": "复刻时间：2026.11.19 00:00 - 2026.12.02 23:59"
-    },
-    {
-     "t": "text",
-     "v": "复刻范围：归巢季四位先祖"
-    },
-    {
-     "t": "text",
-     "v": "先祖收集：无需收集，遇境衣柜前/云巢活动告示板附近点击带有归巢季图标的背包传送到活动场景即可兑换"
-    },
-    {
-     "t": "text",
-     "v": "注意事项：均为一次复刻，记得兑换永久光之翼"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/2bf9639af97d4ce08d9af651ecc90101.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/03/1bb314912a194e5881eee27e6fe8fc87.png"
     }
    ],
    "src": "C"
@@ -189,7 +167,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/02/d18d938adb6041b5a7f692092209210f.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/03/0736cd5115254d2b92dc092cd636ff9d.png"
     }
    ],
    "src": "C"
