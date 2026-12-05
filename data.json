@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 14:05:51",
+ "generated_at": "2026-12-05 22:38:41",
  "today": "2026-12-05",
  "sources": [
   {
@@ -14,13 +14,12 @@
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12254683.html",
+   "list_label": "《光·遇》12.5每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "error": ""
   },
   {
    "key": "B",
@@ -33,10 +32,7 @@
    "stale": true
   }
  ],
- "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "9game 九游 本次抓取失败，已沿用上次数据（时间未知），等下次运行自动恢复"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
@@ -66,35 +62,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「接受一位朋友的礼物」收一颗心或心火"
+     "v": "1、「在云顶浮石冥想」在云野右侧隐藏图左边残楼前实心建筑旁的石碑前光圈处打坐并留言"
     },
     {
      "t": "text",
-     "v": "2、「净化10株黑暗植物」烧10瓣花"
+     "v": "2、「掀翻5只螃蟹」在螃蟹周围长按自己大叫可掀翻螃蟹"
     },
     {
      "t": "text",
-     "v": "3、「点亮一位玩家玩家」抓一个小黑并和他点火"
+     "v": "3、「向一位朋友招手」面向好友做招手动作"
     },
     {
      "t": "text",
-     "v": "4、「在禁阁重温先祖的美好回忆」禁阁四层，雨林星图右边浮空平台上。需点燃蜡烛摆出祈祷动作直到中间石碑完全变白，然后重温出现的先祖的收集过程"
+     "v": "4、「和陌生人坐在长椅上」字面意义"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/04/e4a32453c9fb44b5b6c1a3081d20e823.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/755f170f46774fdd999fa9684aab9d5d.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/04/9541d0a6ac104eab85b0c6832b7e2c28.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/70279b06583242aca4fefe7ec59020a7.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/04/b42fb0e69abd4d8cb2f93f68e6ef405e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/f498cfa0df2d453abc56069a962e144b.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/04/1d53211709994bfc97a18cb0f6dac4b3.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/d57f66b6a5c2420085e9a2d3c8cf1e7f.png"
     }
    ],
    "src": "C"
@@ -104,7 +100,19 @@
    "blocks": [
     {
      "t": "text",
-     "v": "今日无落石"
+     "v": "位置:霞谷圆梦村"
+    },
+    {
+     "t": "text",
+     "v": "性质:红石"
+    },
+    {
+     "t": "text",
+     "v": "时间:10:08-11:00、14:08-15:00、19:08-20:00、22:08-23:00"
+    },
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/86ce05cfd1b84dfc82ffbe1911d2f4e6.png"
     }
    ],
    "src": "C"
@@ -122,11 +130,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周五）大只佬、小不点"
+     "v": "魔法:（每周六）长大成人、返老还童"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还2天23小时59分。本周家具（每13周为一轮，这是第7/13周）:宽单人沙发（20白）、长形茶台（33心）、浴桶（25心）、方框中地毯（40白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还1天23小时59分。本周家具（每13周为一轮，这是第7/13周）:宽单人沙发（20白）、长形茶台（33心）、浴桶（25心）、方框中地毯（40白）"
     }
    ],
    "src": "C"
@@ -136,11 +144,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "禁阁"
+     "v": "云野"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/04/57b62c03fb724f63bf82108ace4a60b2.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/38f52224816344ec92640b4e419f4d19.png"
     }
    ],
    "src": "C"
@@ -150,11 +158,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "云野雨林霞谷"
+     "v": "云野雨林暮土"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/04/04abfaa3c1d24b1c88c1a250e3220200.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/ae0cfc9d937141469404e99ea31c6b1e.png"
     }
    ],
    "src": "C"
@@ -168,7 +176,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内已获得代币:10+2（2为一次性代币）"
+     "v": "包含今日在内已获得代币:15+3（3为一次性代币）"
     },
     {
      "t": "text",
@@ -180,7 +188,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/04/f5b5805cf44d45f6ad29aca63ae9f47e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/f47b4159710d4c2d91c4d5f9b563fce3.png"
     }
    ],
    "src": "C"
@@ -190,7 +198,15 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/04/6cf40516651b429e9a67cf3f094371ca.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/f802f4dedfd24b85b962a3881467b4fd.png"
+    },
+    {
+     "t": "text",
+     "v": "附1 时装节兑换树"
+    },
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/05/58ebdbecbbf64fd193d6f6393f7aa0af.png"
     }
    ],
    "src": "C"
