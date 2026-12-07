@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 04:06:06",
+ "generated_at": "2026-12-07 16:01:08",
  "today": "2026-12-07",
  "sources": [
   {
@@ -7,10 +7,9 @@
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2026年12月06日 13:52:27",
-   "content_date": "2026-12-06",
-   "error": "",
-   "stale": true
+   "updated": "2026年12月07日 14:17:44",
+   "content_date": "2026-12-07",
+   "error": ""
   },
   {
    "key": "C",
@@ -33,28 +32,26 @@
    "stale": true
   }
  ],
- "warnings": [
-  "SkyDailyInfo 的内容日期是 2026-12-06，不是今天"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
    "blocks": [
     {
      "t": "text",
-     "v": "1. 在雨林的大树屋捕捉3个光点"
+     "v": "1. 收集蓝色光芒"
     },
     {
      "t": "text",
-     "v": "2. 点燃20根蜡烛"
+     "v": "2. 净化10株黑暗植物"
     },
     {
      "t": "text",
-     "v": "3. 和朋友击掌"
+     "v": "3. 向一位朋友招手"
     },
     {
      "t": "text",
-     "v": "4. 收集橙色光芒"
+     "v": "4. 在霞谷追逐散落的星光"
     }
    ],
    "kind": "tasks",
@@ -207,7 +204,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "天气播报：大部分地区地区阴天多云，失落方舟将会有灼热碎片降落"
+     "v": "天气播报：今日无碎片降落"
     }
    ],
    "src": "A"
@@ -217,19 +214,27 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 每日任务-在雨林的大树屋捕捉浮动的光点"
+     "v": "📍 每日任务－蓝色光芒"
     },
     {
      "t": "text",
-     "v": "【在雨林的大树屋捕捉浮动的光点】\n1.先前往雨林大厅\n2.往右前飞，即可找到大树屋入口\n3.到达大树屋前，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、未完成集结季季节任务的旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引：\n今日推荐： 光崽干饭图鉴！九种类型你属于哪种？https://ds.163.com/feed/69e6189fd0179a4476925567/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.pzzzyt&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在雨林的大树屋捕捉浮动的光点"
+     "v": "【蓝色光芒】\n出现时机：\n1、当日的每日任务有“收集蓝色光芒”时\n2、接取了魔法季任务二时\n3、森灵日活动期间，当旅人任务解锁至“收集蓝色光芒 储备净水”时\n所在地图：霞谷溜冰场\n位置指引：进入溜冰场就可以看到蓝色光芒啦，但要注意它有时候会潜入水底哦\n今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－蓝色光芒"
     },
     {
      "t": "head",
-     "v": "📍 每日任务－橙色光芒"
+     "v": "📍 每日任务－净化10株黑暗植物"
     },
     {
      "t": "text",
-     "v": "【每日任务－橙色光芒】\n位置：雨林三图\n指引：进入雨林三图后往左飞，找到合适的点位等待即可\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260719/dd6b01556e0e569e39478a219a1c9dad2b06f259.mp4\n今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－橙色光芒"
+     "v": "【每日任务－净化10株黑暗植物】\n1.地点：在雨林与暮土比较容易找到\n2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。\n今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物"
+    },
+    {
+     "t": "head",
+     "v": "📍 每日任务－在霞谷追逐散落的星光"
+    },
+    {
+     "t": "text",
+     "v": "【每日任务－在霞谷追逐散落的星光】\n位置：霞谷－溜冰场\n指引：进入霞谷后，一路滑冰进入溜冰场，星光（一颗会飞的光球）就在溜冰场里飞\n今日推荐：竟然还有人不知道先祖亲密度系统！点击查看https://ds.163.com/feed/69e769052286db49ab0dea0c/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.y2ztoi&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在霞谷追逐散落的星光"
     },
     {
      "t": "head",
@@ -264,7 +269,7 @@
    "src": "B"
   },
   {
-   "title": "🗂️ 任务一：在霞谷的滑行比赛中捕捉浮动的光点 0/1",
+   "title": "🗂️ 任务四：向一位朋友招手 0/1",
    "blocks": [
     {
      "t": "note",
@@ -276,23 +281,19 @@
     },
     {
      "t": "text",
-     "v": "靠近收集三个光点即可完成"
+     "v": "点击屏幕上方中间动作栏 找到招手动作 面对好友 点击并完成招手即可"
     },
     {
      "t": "head",
-     "v": "位置：霞谷 滑行赛道"
+     "v": "注：1～6级招手动作均可完成"
     },
     {
      "t": "img",
-     "v": "https://img.166.net/reunionpub/1_kol_20260630_b66675efe26676574218ca86c2345529"
+     "v": "https://img.166.net/reunionpub/1_kol_20260106_8aafd8f0602cf514c59b93fc26516bb0"
     },
     {
      "t": "img",
-     "v": "https://img.166.net/reunionpub/1_kol_20260630_d5d9f422fce2fb4fcddae059706d5595"
-    },
-    {
-     "t": "img",
-     "v": "https://img.166.net/reunionpub/1_kol_20260630_0a720f2be85727f1efe5aa669f18a657"
+     "v": "https://img.166.net/reunionpub/1_kol_20260518_f04adc529e92fd1f82d458cf6c3f3279"
     }
    ],
    "kind": "archive",
