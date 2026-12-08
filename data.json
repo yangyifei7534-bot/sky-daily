@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07 16:01:08",
- "today": "2026-12-07",
+ "generated_at": "2026-12-08 05:19:49",
+ "today": "2026-12-08",
  "sources": [
   {
    "key": "A",
@@ -9,13 +9,14 @@
    "ok": true,
    "updated": "2026年12月07日 14:17:44",
    "content_date": "2026-12-07",
-   "error": ""
+   "error": "",
+   "stale": true
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/12258392.html",
-   "list_label": "《光·遇》12.7每日任务攻略！",
+   "url": "https://www.9game.cn/skygy/12261022.html",
+   "list_label": "《光·遇》12.8每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
@@ -32,7 +33,9 @@
    "stale": true
   }
  ],
- "warnings": [],
+ "warnings": [
+  "SkyDailyInfo 的内容日期是 2026-12-07，不是今天"
+ ],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
@@ -62,35 +65,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「在雨林的大树屋捕捉浮动的光点」雨林大树屋，抓住三道光即可"
+     "v": "1、「接受一位朋友的礼物」收一颗心或心火"
     },
     {
      "t": "text",
-     "v": "2、「点燃20根蜡烛」"
+     "v": "2、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
     },
     {
      "t": "text",
-     "v": "3、「和朋友击掌」字面意义，也可和集结季向导完成"
+     "v": "3、「收集30点烛光」"
     },
     {
      "t": "text",
-     "v": "4、「收集橙色光芒」雨林水母图前左边分叉路（高台小金人附近）"
+     "v": "4、「在暮土重温先祖的美好回忆」暮土图一，地图左侧倾斜大柱子背面"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/88a230bba52f46af84c7b266cdeba022.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/1ce47d62596d4a7da88ebd83aa4ae16f.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/f1c37b735a984c2984245fea466746b3.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/d5592902222742bbaad41f7d49f4956c.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/1189fc4df776473cb067c813542e5115.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/4812196308434af69babbdcf5e76f3af.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/8ff576b6783f48998254624b74a67b9f.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/5e76c2be18a44bc68ba5a4efda3125eb.png"
     }
    ],
    "src": "C"
@@ -100,7 +103,19 @@
    "blocks": [
     {
      "t": "text",
-     "v": "今日无落石"
+     "v": "位置:云野图一"
+    },
+    {
+     "t": "text",
+     "v": "性质:黑石"
+    },
+    {
+     "t": "text",
+     "v": "时间:9:08-10:00、14:08-15:00、19:08-20:00"
+    },
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/56b01e551e8e43a3a39b91fdb0d2aa34.png"
     }
    ],
    "src": "C"
@@ -118,11 +133,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周一）烟花魔法"
+     "v": "魔法:（每周二）光能药剂"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还6天23小时59分。本周家具（每13周为一轮，这是第8/13周）:正方床头柜（25白）、长方茶台（28红）、堆叠蜡烛灯（16红）、条纹中地毯（50白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还5天23小时59分。本周家具（每13周为一轮，这是第8/13周）:正方床头柜（25白）、长方茶台（28红）、堆叠蜡烛灯（16红）、条纹中地毯（50白）"
     }
    ],
    "src": "C"
@@ -132,11 +147,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "霞谷"
+     "v": "暮土"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/10d35eea705543ccb669c91c76706582.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/b55e260719554164a19f2ae9343b96e0.png"
     }
    ],
    "src": "C"
@@ -146,11 +161,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "霞谷"
+     "v": "暮土"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/411f0fe0b63c4ab593bbaa3fca679650.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/dc619053afe34af4b8b8d90409333d5b.png"
     }
    ],
    "src": "C"
@@ -164,7 +179,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内已获得代币:25+5（5为一次性代币）"
+     "v": "包含今日在内已获得代币:30+6（6为一次性代币）"
     },
     {
      "t": "text",
@@ -176,7 +191,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/daee9482cabb48159df540d369763f2e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/bd2536bcbcbf4214b7f3729450c523eb.png"
     }
    ],
    "src": "C"
@@ -186,7 +201,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/b4cfc543fc2647259d05164d9ff3b5e9.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/4df5afbd5793457daa71eaefd5f0b2f1.png"
     },
     {
      "t": "text",
@@ -194,7 +209,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/07/9f08229567414ca9b0443b0155179605.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/614d86e8baf84ecdacda6c65c9ccc3d5.png"
     }
    ],
    "src": "C"
