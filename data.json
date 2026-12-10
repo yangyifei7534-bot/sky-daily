@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09 16:11:40",
- "today": "2026-12-09",
+ "generated_at": "2026-12-10 06:22:56",
+ "today": "2026-12-10",
  "sources": [
   {
    "key": "A",
@@ -9,18 +9,18 @@
    "ok": true,
    "updated": "2026年12月09日 17:43:02",
    "content_date": "2026-12-09",
-   "error": ""
+   "error": "",
+   "stale": true
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12267914.html",
+   "list_label": "《光·遇》12.10每日任务攻略！",
    "ok": true,
-   "updated": "2026-12-08 10:29:45",
-   "content_date": "2026-12-08",
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "updated": null,
+   "content_date": null,
+   "error": ""
   },
   {
    "key": "B",
@@ -34,8 +34,7 @@
   }
  ],
  "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "9game 九游 本次抓取失败，已沿用上次数据（2026-12-08），等下次运行自动恢复"
+  "SkyDailyInfo 的内容日期是 2026-12-09，不是今天"
  ],
  "sections": [
   {
@@ -66,19 +65,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「接受一位朋友的礼物」收一颗心或心火"
+     "v": "1、「点亮一位玩家玩家」抓一个小黑并和他点火"
     },
     {
      "t": "text",
-     "v": "2、「拾起一只"
-    },
-    {
-     "t": "text",
-     "v": "螃蟹"
-    },
-    {
-     "t": "text",
-     "v": "」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
+     "v": "2、「点燃20根蜡烛」"
     },
     {
      "t": "text",
@@ -86,31 +77,23 @@
     },
     {
      "t": "text",
-     "v": "4、「在暮土重温先祖的美好回忆」暮土图一，"
-    },
-    {
-     "t": "text",
-     "v": "地图"
-    },
-    {
-     "t": "text",
-     "v": "左侧倾斜大柱子背面"
+     "v": "4、「在云野重温先祖的美好回忆」云野左侧隐藏图，一直往前走靠近三塔图那边的石壁上光门内"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/1ce47d62596d4a7da88ebd83aa4ae16f.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/5a46b39432a540da84d8b93fe62a1a65.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/d5592902222742bbaad41f7d49f4956c.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/8eb9c666e3e743709d3844d7ec4b7b62.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/4812196308434af69babbdcf5e76f3af.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/9ed75b93031e4afab47ec462a58e490a.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/5e76c2be18a44bc68ba5a4efda3125eb.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/0bbc672316214d45b8585b3b9c64d3bd.png"
     }
    ],
    "src": "C"
@@ -120,19 +103,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:云野图一"
-    },
-    {
-     "t": "text",
-     "v": "性质:黑石"
-    },
-    {
-     "t": "text",
-     "v": "时间:9:08-10:00、14:08-15:00、19:08-20:00"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/56b01e551e8e43a3a39b91fdb0d2aa34.png"
+     "v": "今日无落石"
     }
    ],
    "src": "C"
@@ -142,15 +113,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "魔法工坊［遇境/"
-    },
-    {
-     "t": "text",
-     "v": "方舟"
-    },
-    {
-     "t": "text",
-     "v": "/云巢魔法商店]  常规"
+     "v": "魔法工坊［遇境/方舟/云巢魔法商店]  常规"
     },
     {
      "t": "text",
@@ -158,19 +121,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周二）光能药剂"
+     "v": "魔法:（每周四）漂浮魔法"
     },
     {
      "t": "text",
-     "v": "筑巢工坊"
-    },
-    {
-     "t": "text",
-     "v": "家具"
-    },
-    {
-     "t": "text",
-     "v": "柜台每周一刷新，距离下次刷新还5天23小时59分。本周家具（每13周为一轮，这是第8/13周）:正方床头柜（25白）、长方茶台（28红）、堆叠蜡烛灯（16红）、条纹中地毯（50白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还3天23小时59分。本周家具（每13周为一轮，这是第8/13周）:正方床头柜（25白）、长方茶台（28红）、堆叠蜡烛灯（16红）、条纹中地毯（50白）"
     }
    ],
    "src": "C"
@@ -180,11 +135,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "暮土"
+     "v": "云野"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/b55e260719554164a19f2ae9343b96e0.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/d2ca70389fa94c8dbc258b4dd5846cf2.png"
     }
    ],
    "src": "C"
@@ -194,11 +149,41 @@
    "blocks": [
     {
      "t": "text",
-     "v": "暮土"
+     "v": "云野"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/dc619053afe34af4b8b8d90409333d5b.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/f9dd136ceabd4b3b8c407e85b116f596.png"
+    }
+   ],
+   "src": "C"
+  },
+  {
+   "title": "🎉 先祖复刻",
+   "blocks": [
+    {
+     "t": "text",
+     "v": "复刻时间:2026.12.10 早06:00- 12.14 午12:00"
+    },
+    {
+     "t": "text",
+     "v": "复刻物品:棉质长袍（可染色）、毛围领、火焰背头"
+    },
+    {
+     "t": "text",
+     "v": "预估兑换树"
+    },
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/ca2601a09cde4e35906e9bc225d4f179.png"
+    },
+    {
+     "t": "text",
+     "v": "动作展示"
+    },
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/d384baf630be4cdfba090e4e734b2882.webp"
     }
    ],
    "src": "C"
@@ -208,15 +193,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "活动"
+     "v": "活动时间:2026.12.03 - 2026.12.16 23:59"
     },
     {
      "t": "text",
-     "v": "时间:2026.12.03 - 2026.12.16 23:59"
-    },
-    {
-     "t": "text",
-     "v": "包含今日在内已获得代币:30+6（6为一次性代币）"
+     "v": "包含今日在内已获得代币:40+8（8为一次性代币）"
     },
     {
      "t": "text",
@@ -228,7 +209,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/bd2536bcbcbf4214b7f3729450c523eb.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/57aff9b2272e48849d04c7051df2ea3f.png"
     }
    ],
    "src": "C"
@@ -238,7 +219,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/4df5afbd5793457daa71eaefd5f0b2f1.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/544be8390e104cdbb6ddc73c9a9628e9.png"
     },
     {
      "t": "text",
@@ -246,7 +227,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/08/614d86e8baf84ecdacda6c65c9ccc3d5.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/10/aceb9cbb5dbd455cbb61f17b6e12ed86.png"
     }
    ],
    "src": "C"
