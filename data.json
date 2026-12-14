@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13 22:06:11",
- "today": "2026-12-13",
+ "generated_at": "2026-12-14 10:08:27",
+ "today": "2026-12-14",
  "sources": [
   {
    "key": "A",
@@ -9,13 +9,14 @@
    "ok": true,
    "updated": "2026年12月13日 19:43:59",
    "content_date": "2026-12-13",
-   "error": ""
+   "error": "",
+   "stale": true
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/12277673.html",
-   "list_label": "《光·遇》12.13每日任务攻略！",
+   "url": "https://www.9game.cn/skygy/12278794.html",
+   "list_label": "《光·遇》12.14每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
@@ -32,7 +33,9 @@
    "stale": true
   }
  ],
- "warnings": [],
+ "warnings": [
+  "SkyDailyInfo 的内容日期是 2026-12-13，不是今天"
+ ],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
@@ -62,35 +65,67 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「在水母上恢复能量」完全耗空能量后靠近可回能水母"
+     "v": "1、"
     },
     {
      "t": "text",
-     "v": "2、「在荧光小菇恢复能量」完全没有能量后靠近荧光蘑菇"
+     "v": "「和朋友击掌」"
     },
     {
      "t": "text",
-     "v": "3、「向一位朋友招手」面向好友做招手动作"
+     "v": "字面意义，也可和集结季向导完成"
     },
     {
      "t": "text",
-     "v": "4、「焦虑渔夫在藏宝岛礁需要一些帮助」需先收集潜海季先祖【焦虑渔夫】。从暮土大厅右侧码头坐船前往藏宝岛礁，在向导船右侧岸边找到渔夫开启任务，等鱼第三次叫（大光圈）时点击钓起鱼并交给渔夫即可"
+     "v": "2、"
+    },
+    {
+     "t": "text",
+     "v": "「向一位朋友做动作」"
+    },
+    {
+     "t": "text",
+     "v": "好友做任意动作"
+    },
+    {
+     "t": "text",
+     "v": "3、"
+    },
+    {
+     "t": "text",
+     "v": "「接受一位朋友的礼物」"
+    },
+    {
+     "t": "text",
+     "v": "收一颗心或心火"
+    },
+    {
+     "t": "text",
+     "v": "4、"
+    },
+    {
+     "t": "text",
+     "v": "「在禁阁重温先祖的美好回忆」"
+    },
+    {
+     "t": "text",
+     "v": "禁阁一层双人门内，正中间平台上（归属季先祖“智慧长者”）"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/56b28e1e937f4bd8be9cc2e9d41f3ec2.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/e03dd377c59c4496b55162f58ec92344.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/06f314e22ab847b49f471949cf99659f.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/5038afa98e3b415d8c39b65204225efd.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/af1cf27f0f804481ab0fb10c8aa3e56a.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/482c23e4529d4b719d82fbf408bce21b.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/f04b36e223ae44a0a86a805dcbd47ca6.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/bd0aa4c0e7584a7d9140ee4da21e685f.png"
     }
    ],
    "src": "C"
@@ -100,19 +135,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:云野圣岛"
-    },
-    {
-     "t": "text",
-     "v": "性质:红石"
-    },
-    {
-     "t": "text",
-     "v": "时间:7:08-8:00、13:08-14:00、19:08-20:00、21:08-22:00"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/1de5308eea1f4773b523d4c8475d7cea.png"
+     "v": "今日无落石"
     }
    ],
    "src": "C"
@@ -130,11 +153,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周日）绚丽彩虹、体型重塑"
+     "v": "魔法:（每周一）烟花魔法"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还0天23小时59分。本周家具（每13周为一轮，这是第8/13周）:正方床头柜（25白）、长方茶台（28红）、堆叠蜡烛灯（16红）、条纹中地毯（50白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还6天23小时59分。本周家具（每13周为一轮，这是第9/13周）:厨具套装壁挂（ 25白）、带盖方盒（10白）、洗漱台（40白）、格纹中地毯（18心）"
     }
    ],
    "src": "C"
@@ -144,11 +167,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "暮土"
+     "v": "禁阁"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/734addc0dcff4d16b3e11a2b8be10078.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/30c4c8a920644929a7fedb39c36bfd51.png"
     }
    ],
    "src": "C"
@@ -158,11 +181,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "雨林暮土禁阁"
+     "v": "全图"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/c6b0ef9132cf413385a20aa7cc1dfa9e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/b8f75f54883d4261adb6ab47ce8b066e.png"
     }
    ],
    "src": "C"
@@ -184,7 +207,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/ce9ff972561c4898acd268753010a4b8.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/3742a2083d9b420dafc0fe43917d9417.png"
     },
     {
      "t": "text",
@@ -192,7 +215,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/68a5639323b649248098a656b94a400a.gif"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/88745a6f3bf94c5d9f84974e7e747e19.gif"
     }
    ],
    "src": "C"
@@ -206,7 +229,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内已获得代币:55+11（11为一次性代币）"
+     "v": "包含今日在内已获得代币:60+12（12为一次性代币）"
     },
     {
      "t": "text",
@@ -218,7 +241,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/be1da83d73f341238bb9a797a590ae5c.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/c16ed4f25fa34323a08420f546cc9c88.png"
     }
    ],
    "src": "C"
@@ -228,7 +251,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/b9263e05c19e48feb35d17472cc44b18.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/d53c138f2565472a8e7253ec615f51a5.png"
     },
     {
      "t": "text",
@@ -236,7 +259,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/13/0449315467bc471bb4cfc4b0ab64bf77.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/14/3dab9cff80104b1388c5c76beba9fc29.png"
     }
    ],
    "src": "C"
