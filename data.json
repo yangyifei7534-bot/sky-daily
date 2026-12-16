@@ -1,22 +1,21 @@
 {
- "generated_at": "2026-12-15 12:31:30",
- "today": "2026-12-15",
+ "generated_at": "2026-12-16 07:38:54",
+ "today": "2026-12-16",
  "sources": [
   {
    "key": "A",
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2026年12月14日 20:29:35",
-   "content_date": "2026-12-14",
-   "error": "",
-   "stale": true
+   "updated": "2026年12月16日 02:22:16",
+   "content_date": "2026-12-16",
+   "error": ""
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/12282114.html",
-   "list_label": "《光·遇》12.15每日任务攻略！",
+   "url": "https://www.9game.cn/skygy/12284851.html",
+   "list_label": "《光·遇》12.16每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
@@ -33,28 +32,26 @@
    "stale": true
   }
  ],
- "warnings": [
-  "SkyDailyInfo 的内容日期是 2026-12-14，不是今天"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
    "blocks": [
     {
      "t": "text",
-     "v": "1. 和朋友击掌"
+     "v": "1. 向一位朋友做个动作"
     },
     {
      "t": "text",
-     "v": "2. 向一位朋友做个动作"
+     "v": "2. 接受一位朋友的礼物"
     },
     {
      "t": "text",
-     "v": "3. 接受一位朋友的礼物"
+     "v": "3. 拾起一只螃蟹"
     },
     {
      "t": "text",
-     "v": "4. 前往禁阁重温智慧长者的回忆"
+     "v": "4. 前往雨林重温娇嗔搬运工的回忆"
     }
    ],
    "kind": "tasks",
@@ -65,35 +62,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「净化10株黑暗植物」烧10瓣花"
+     "v": "1、「向一位朋友做动作」好友做任意动作"
     },
     {
      "t": "text",
-     "v": "2、「向一位朋友招手」面向好友做招手动作"
+     "v": "2、「接受一位朋友的礼物」收一颗心或心火"
     },
     {
      "t": "text",
-     "v": "3、「在荧光小菇恢复能量」完全没有能量后靠近荧光蘑菇"
+     "v": "3、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
     },
     {
      "t": "text",
-     "v": "4、「点燃20根蜡烛」"
+     "v": "4、「在雨林重温先祖的美好回忆」雨林蘑菇图，靠近出口的拱桥左边洞口"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/6e33e56660f2466785d28c10c7bade05.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/0ae39bb6bea3480fa3abebd7ee07d217.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/844bb1f598dc4b39857843d8f328317d.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/c40b660e2a064e0694d026f1c0f2bdb1.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/3ff53c32e6cd4f209dfd3073e0ba70a7.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/983bc06ac58b45d3ae33e98ead21bf3a.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/affb443c5e3f4075ae6ac7c08b8a583c.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/172caefbedca47bca089ed7bf93eb7b1.png"
     }
    ],
    "src": "C"
@@ -103,7 +100,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:霞谷滑冰场"
+     "v": "位置:暮土终点图"
     },
     {
      "t": "text",
@@ -111,11 +108,11 @@
     },
     {
      "t": "text",
-     "v": "时间:9:08-10:00、14:08-15:00、19:08-20:00"
+     "v": "时间:9:08-10:00、15:08-16:00、21:08-22:00"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/68a6fd37cf794db7ba9267c6f81fd801.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/75196cb270aa4d199a124d75b2b955f6.png"
     }
    ],
    "src": "C"
@@ -133,11 +130,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周二）光能药剂"
+     "v": "魔法:（每周三）璀璨之星"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还5天23小时59分。本周家具（每13周为一轮，这是第9/13周）:厨具套装壁挂（ 25白）、带盖方盒（10白）、洗漱台（40白）、格纹中地毯（18心）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还4天23小时59分。本周家具（每13周为一轮，这是第9/13周）:厨具套装壁挂（ 25白）、带盖方盒（10白）、洗漱台（40白）、格纹中地毯（18心）"
     }
    ],
    "src": "C"
@@ -147,11 +144,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "云野"
+     "v": "雨林"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/8e5da785a0cd45b7b6b1f42eb1f28ed8.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/0952112e9da0437190bc0cce99b36875.png"
     }
    ],
    "src": "C"
@@ -165,7 +162,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/50dcc13073e44b34913c1361e8b6bd5e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/df630cb5297045ca914886f706ecaff3.png"
     }
    ],
    "src": "C"
@@ -179,7 +176,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内已获得代币:63+13（13为一次性代币）"
+     "v": "包含今日在内已获得代币:70+14（14为一次性代币）"
     },
     {
      "t": "text",
@@ -191,7 +188,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/f692a7604e9b49a19eb4038c665c788e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/a0afdadeedbd497baaeaf94cf382fd67.png"
     }
    ],
    "src": "C"
@@ -201,7 +198,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/8717e97428ce4b259a26a00db0bf0663.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/d65e7ba5266b4f8dabbff77236b0f601.png"
     },
     {
      "t": "text",
@@ -209,7 +206,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/15/f62c7b1e16614c43a318890a5528c923.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/3ccf9f5cddf84cfe99cd158e8c5fb1ce.png"
     }
    ],
    "src": "C"
@@ -219,7 +216,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "天气播报：今日无碎片降落"
+     "v": "天气播报：今日将会有冷却碎片坠落在远古战场"
     }
    ],
    "src": "A"
@@ -229,11 +226,19 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 智慧长者路线"
+     "v": "📍 掀螃蟹攻略"
     },
     {
      "t": "text",
-     "v": "【归属季·智慧长者路线】\n先祖位置：禁阁·档案阁\n2、若在图示位置找不到先祖，有可能是因为其他旅人正在收集，可重新进入地图再试试看～\n今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=智慧长者路线"
+     "v": "【掀螃蟹】\n在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。\n走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~\n今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略"
+    },
+    {
+     "t": "head",
+     "v": "📍 雨林·娇嗔搬运工"
+    },
+    {
+     "t": "text",
+     "v": "【雨林·娇嗔搬运工】\n先祖位置：进入雨林荧光森林后，沿小河走到小桥前，上桥后向左走，先祖在洞口静静等候~\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260921/0a413eb51ba22a294291872665d662c756550e57.mp4\n兑换图鉴：\n今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=雨林·娇嗔搬运工"
     },
     {
      "t": "head",
