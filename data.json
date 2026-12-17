@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16 22:57:29",
- "today": "2026-12-16",
+ "generated_at": "2026-12-17 03:09:29",
+ "today": "2026-12-17",
  "sources": [
   {
    "key": "A",
@@ -9,13 +9,14 @@
    "ok": true,
    "updated": "2026年12月16日 19:00:27",
    "content_date": "2026-12-16",
-   "error": ""
+   "error": "",
+   "stale": true
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/12284851.html",
-   "list_label": "《光·遇》12.16每日任务攻略！",
+   "url": "https://www.9game.cn/skygy/12288925.html",
+   "list_label": "《光·遇》12.17每日任务攻略.",
    "ok": true,
    "updated": null,
    "content_date": null,
@@ -32,7 +33,9 @@
    "stale": true
   }
  ],
- "warnings": [],
+ "warnings": [
+  "SkyDailyInfo 的内容日期是 2026-12-16，不是今天"
+ ],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
@@ -62,35 +65,63 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「向一位朋友做动作」好友做任意动作"
+     "v": "1、"
     },
     {
      "t": "text",
-     "v": "2、「接受一位朋友的礼物」收一颗心或心火"
+     "v": "「在圆梦村拜访温泉」"
     },
     {
      "t": "text",
-     "v": "3、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
+     "v": "前往霞谷圆梦村，在圆梦村向导身后的山顶找到温泉并停留60秒"
     },
     {
      "t": "text",
-     "v": "4、「在雨林重温先祖的美好回忆」雨林蘑菇图，靠近出口的拱桥左边洞口"
+     "v": "2、"
+    },
+    {
+     "t": "text",
+     "v": "「净化10株黑暗植物」"
+    },
+    {
+     "t": "text",
+     "v": "烧10瓣花"
+    },
+    {
+     "t": "text",
+     "v": "3、"
+    },
+    {
+     "t": "text",
+     "v": "「和好友击掌」"
+    },
+    {
+     "t": "text",
+     "v": "与好友进行一次击掌互动"
+    },
+    {
+     "t": "text",
+     "v": "4、"
+    },
+    {
+     "t": "text",
+     "v": "「收集30点烛光」"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/0ae39bb6bea3480fa3abebd7ee07d217.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/17/56671977f4874de2bcf70a182f59aaea.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/c40b660e2a064e0694d026f1c0f2bdb1.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/17/5ffbefbd7ec949d8a2ab00571510e739.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/983bc06ac58b45d3ae33e98ead21bf3a.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/17/2ce8cdfc7b78428581254a2199a782f3.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/172caefbedca47bca089ed7bf93eb7b1.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/17/dc92fcf23d7d40c98cdb0fd8d4bb991e.png"
     }
    ],
    "src": "C"
@@ -100,19 +131,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:暮土终点图"
-    },
-    {
-     "t": "text",
-     "v": "性质:黑石"
-    },
-    {
-     "t": "text",
-     "v": "时间:9:08-10:00、15:08-16:00、21:08-22:00"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/75196cb270aa4d199a124d75b2b955f6.png"
+     "v": "今日无落石"
     }
    ],
    "src": "C"
@@ -130,11 +149,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周三）璀璨之星"
+     "v": "魔法:（每周四）漂浮魔法"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还4天23小时59分。本周家具（每13周为一轮，这是第9/13周）:厨具套装壁挂（ 25白）、带盖方盒（10白）、洗漱台（40白）、格纹中地毯（18心）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还3天23小时59分。本周家具（每13周为一轮，这是第9/13周）:厨具套装壁挂（ 25白）、带盖方盒（10白）、洗漱台（40白）、格纹中地毯（18心）"
     }
    ],
    "src": "C"
@@ -144,11 +163,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "雨林"
+     "v": "霞谷"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/0952112e9da0437190bc0cce99b36875.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/17/aa030bf642ab4bf88f442db3bba0ff58.png"
     }
    ],
    "src": "C"
@@ -162,33 +181,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/df630cb5297045ca914886f706ecaff3.png"
-    }
-   ],
-   "src": "C"
-  },
-  {
-   "title": "🎉 时装节",
-   "blocks": [
-    {
-     "t": "text",
-     "v": "活动时间:2026.12.03 - 2026.12.16 23:59"
-    },
-    {
-     "t": "text",
-     "v": "包含今日在内已获得代币:70+14（14为一次性代币）"
-    },
-    {
-     "t": "text",
-     "v": "一次性代币获取方式:舞台附近直接拾取"
-    },
-    {
-     "t": "text",
-     "v": "每日5枚代币获取方式:查看当日时装节舞台处的留影"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/a0afdadeedbd497baaeaf94cf382fd67.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/17/7a42a30b89bc4af9bc1fd9e970ee9739.png"
     }
    ],
    "src": "C"
@@ -198,15 +191,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/d65e7ba5266b4f8dabbff77236b0f601.png"
-    },
-    {
-     "t": "text",
-     "v": "附1 时装节兑换树"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/16/3ccf9f5cddf84cfe99cd158e8c5fb1ce.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/17/ebf1a4e84f47490ea5c1acd58defa7aa.png"
     }
    ],
    "src": "C"
