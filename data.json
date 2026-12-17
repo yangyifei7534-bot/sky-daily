@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 03:09:29",
+ "generated_at": "2026-12-17 10:21:54",
  "today": "2026-12-17",
  "sources": [
   {
@@ -7,10 +7,9 @@
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2026年12月16日 19:00:27",
-   "content_date": "2026-12-16",
-   "error": "",
-   "stale": true
+   "updated": "2026年12月17日 12:42:01",
+   "content_date": "2026-12-17",
+   "error": ""
   },
   {
    "key": "C",
@@ -33,28 +32,26 @@
    "stale": true
   }
  ],
- "warnings": [
-  "SkyDailyInfo 的内容日期是 2026-12-16，不是今天"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
    "blocks": [
     {
      "t": "text",
-     "v": "1. 向一位朋友做个动作"
+     "v": "1. 在圆梦村的温泉休息一下"
     },
     {
      "t": "text",
-     "v": "2. 接受一位朋友的礼物"
+     "v": "2. 净化10株黑暗植物"
     },
     {
      "t": "text",
-     "v": "3. 拾起一只螃蟹"
+     "v": "3. 和朋友击掌"
     },
     {
      "t": "text",
-     "v": "4. 前往雨林重温娇嗔搬运工的回忆"
+     "v": "4. 收集30点烛火"
     }
    ],
    "kind": "tasks",
@@ -201,7 +198,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "天气播报：今日将会有冷却碎片坠落在远古战场"
+     "v": "天气播报：今日无碎片降落"
     }
    ],
    "src": "A"
@@ -211,19 +208,19 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 掀螃蟹攻略"
+     "v": "📍 每日任务-在圆梦村的温泉休息一下"
     },
     {
      "t": "text",
-     "v": "【掀螃蟹】\n在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。\n走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~\n今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略"
+     "v": "【每日任务-在圆梦村的温泉休息一下】\n位置：霞谷-圆梦村\n指引：\n1.先前往霞谷大厅\n2.往右飞，找到圆梦村入口\n3.进入圆梦村后，前往右上方的山峰，温泉就在此处\n4.在温泉处稍作休息，待任务进度条满即可\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260615/78bf6e76018df91fafc02eaa56786b902a415226.mp4\n今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在圆梦村的温泉休息一下"
     },
     {
      "t": "head",
-     "v": "📍 雨林·娇嗔搬运工"
+     "v": "📍 每日任务－净化10株黑暗植物"
     },
     {
      "t": "text",
-     "v": "【雨林·娇嗔搬运工】\n先祖位置：进入雨林荧光森林后，沿小河走到小桥前，上桥后向左走，先祖在洞口静静等候~\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260921/0a413eb51ba22a294291872665d662c756550e57.mp4\n兑换图鉴：\n今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=雨林·娇嗔搬运工"
+     "v": "【每日任务－净化10株黑暗植物】\n1.地点：在雨林与暮土比较容易找到\n2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。\n今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物"
     },
     {
      "t": "head",
@@ -255,6 +252,33 @@
      "v": "存档源 sky-auto 表面上每天照常提交，但它的上游 KOL「Sky孤独旅人」已于 2026-06-30 宣布停止每日更新，图文从那天起就没变过。下面只保留与今日任务名称匹配的攻略和固定参考；季节蜡烛 / 大蜡烛 / 免费魔法等每天会变的内容已自动隐藏。"
     }
    ],
+   "src": "B"
+  },
+  {
+   "title": "🗂️ 任务二：收集30点烛火 0/30",
+   "blocks": [
+    {
+     "t": "note",
+     "v": "存档内容（素材 2026-06-30，与今日任务匹配），仅供参考"
+    },
+    {
+     "t": "text",
+     "v": "完成方法："
+    },
+    {
+     "t": "text",
+     "v": "1.领取任务"
+    },
+    {
+     "t": "text",
+     "v": "2.靠近地图当中 点燃的蜡烛上方的烛光/净化黑暗植物后的烛光 收集30滴即可"
+    },
+    {
+     "t": "img",
+     "v": "https://img.166.net/reunionpub/1_kol_20251006_904146ea633d7507084b73346fe1b462.png"
+    }
+   ],
+   "kind": "archive",
    "src": "B"
   },
   {
