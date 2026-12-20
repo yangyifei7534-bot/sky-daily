@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20 07:46:37",
+ "generated_at": "2026-12-20 19:52:03",
  "today": "2026-12-20",
  "sources": [
   {
@@ -14,13 +14,12 @@
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12297429.html",
+   "list_label": "《光·遇》12.20每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "error": ""
   },
   {
    "key": "B",
@@ -33,10 +32,7 @@
    "stale": true
   }
  ],
- "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "9game 九游 本次抓取失败，已沿用上次数据（时间未知），等下次运行自动恢复"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
@@ -66,7 +62,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「点燃20根蜡烛」"
+     "v": "1、「与蝴蝶在蝴蝶平原一起飞翔」在云野图一有蝴蝶的位置飞，让蝴蝶绕着光之子旋转即可积攒任务进度，也可在蝴蝶多的地方大叫吸引蝴蝶"
     },
     {
      "t": "text",
@@ -74,27 +70,27 @@
     },
     {
      "t": "text",
-     "v": "3、「掀翻5只螃蟹」在螃蟹周围长按自己大叫可掀翻螃蟹"
+     "v": "3、「向一位朋友招手」面向好友做招手动作"
     },
     {
      "t": "text",
-     "v": "4、「在暮土重温先祖的美好回忆」暮土图一，地图左侧倾斜大柱子背面"
+     "v": "4、@「光之低语者在云顶浮石需要帮助」前往云野右侧隐藏图，跟随蓝色星星指引找到先祖点击图标开始任务，等先祖带着船过来后站上船随船飞一圈即可自动完成"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/18/3c24ee6cdb3f4059a5df73b46c4a4490.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/34b20ee02b884f58a30b9c0830597abf.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/18/a179de9ef4ff46c6ad191d80b5056412.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/3882fbf6548b4936a5c9abc10d82fbbf.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/18/b2962f699eb94d7c8d3c252ca09aeb37.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/9f77322bb96c4a6fb8f418a751518b23.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/18/540f4160bbb7456cb0716869b531aa05.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/45c1b18754934bb9b54af6a5752ada01.png"
     }
    ],
    "src": "C"
@@ -104,7 +100,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:云野右隐"
+     "v": "位置:霞谷雪隐峰"
     },
     {
      "t": "text",
@@ -112,11 +108,11 @@
     },
     {
      "t": "text",
-     "v": "时间:11:08-12:00、17:08-18:00、21:08-22:00、23:08-24:00"
+     "v": "时间:7:08-8:00、13:08-14:00、19:08-20:00、21:08-22:00"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/18/59dbe39a62084708b795f5b63a9dea81.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/a74ff117143a4d56bc8c59fdeb72143d.png"
     }
    ],
    "src": "C"
@@ -134,11 +130,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周五）大只佬、小不点"
+     "v": "魔法:（每周日）绚丽彩虹、体型重塑"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还2天23小时59分。本周家具（每13周为一轮，这是第9/13周）:厨具套装壁挂（ 25白）、带盖方盒（10白）、洗漱台（40白）、格纹中地毯（18心）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还0天23小时59分。本周家具（每13周为一轮，这是第9/13周）:厨具套装壁挂（ 25白）、带盖方盒（10白）、洗漱台（40白）、格纹中地毯（18心）"
     }
    ],
    "src": "C"
@@ -148,11 +144,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "暮土"
+     "v": "云野"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/18/0e44b49ef66d4eb28bc7d07ac2fe34df.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/00bd68b6d33f4698bc0c6001962b0914.png"
     }
    ],
    "src": "C"
@@ -162,11 +158,45 @@
    "blocks": [
     {
      "t": "text",
-     "v": "全图"
+     "v": "雨林、暮土、禁阁"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/18/146cd745647c478c8cc8574e5ebee45c.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/bae9f9a562294766b509a0abee7a2e17.png"
+    }
+   ],
+   "src": "C"
+  },
+  {
+   "title": "🎉 宴会节",
+   "blocks": [
+    {
+     "t": "text",
+     "v": "活动时间:2026.12.19 - 2027.01.08"
+    },
+    {
+     "t": "text",
+     "v": "包含今日在内，已获得代币:10+15（15为一次性代币）"
+    },
+    {
+     "t": "text",
+     "v": "每日代币获取方式:圆梦村礼物台"
+    },
+    {
+     "t": "text",
+     "v": "挂机"
+    },
+    {
+     "t": "text",
+     "v": "/爱丽丝咖啡屋做任务"
+    },
+    {
+     "t": "text",
+     "v": "注:有4个新增冰雕家具别忘了"
+    },
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/a260ffb971924814a8320c78405153e5.png"
     }
    ],
    "src": "C"
@@ -176,7 +206,27 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/18/c44bec1c8f674f9b866293f0e1bbeaff.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/be45f4b1e0b34897b6a2392b084cae18.png"
+    }
+   ],
+   "src": "C"
+  },
+  {
+   "title": "🎉 附1 宴会节兑换树",
+   "blocks": [
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/c16a2be82ab44187bc5f5040ef9b1477.png"
+    }
+   ],
+   "src": "C"
+  },
+  {
+   "title": "🎉 附2 宴会节活动地图简略说明",
+   "blocks": [
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/eeb6cb32dd4540c793dd4557c9f3db03.png"
     }
    ],
    "src": "C"
