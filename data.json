@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 02:29:34",
+ "generated_at": "2026-12-21 09:34:19",
  "today": "2026-12-21",
  "sources": [
   {
@@ -7,21 +7,19 @@
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2026年12月20日 11:42:09",
-   "content_date": "2026-12-20",
-   "error": "",
-   "stale": true
+   "updated": "2026年12月21日 11:59:28",
+   "content_date": "2026-12-21",
+   "error": ""
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12298934.html",
+   "list_label": "《光·遇》12.21每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "error": ""
   },
   {
    "key": "B",
@@ -34,30 +32,26 @@
    "stale": true
   }
  ],
- "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "SkyDailyInfo 的内容日期是 2026-12-20，不是今天",
-  "9game 九游 本次抓取失败，已沿用上次数据（时间未知），等下次运行自动恢复"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
    "blocks": [
     {
      "t": "text",
-     "v": "1. 与蝴蝶在蝴蝶平原中一起飞翔"
+     "v": "1. 向一位朋友做个动作"
     },
     {
      "t": "text",
-     "v": "2. 在荧光小菇旁回复能量"
+     "v": "2. 拾起一只螃蟹"
     },
     {
      "t": "text",
-     "v": "3. 向一位玩家招手"
+     "v": "3. 净化10株黑暗植物"
     },
     {
      "t": "text",
-     "v": "4. 帮助光之低语者"
+     "v": "4. 前往雨林重温挑衅艺人的回忆"
     }
    ],
    "kind": "tasks",
@@ -68,35 +62,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「与蝴蝶在蝴蝶平原一起飞翔」在云野图一有蝴蝶的位置飞，让蝴蝶绕着光之子旋转即可积攒任务进度，也可在蝴蝶多的地方大叫吸引蝴蝶"
+     "v": "1、「向一位朋友做动作」好友做任意动作"
     },
     {
      "t": "text",
-     "v": "2、「在荧光小菇恢复能量」完全没有能量后靠近荧光蘑菇"
+     "v": "2、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
     },
     {
      "t": "text",
-     "v": "3、「向一位朋友招手」面向好友做招手动作"
+     "v": "3、「净化10株黑暗植物」烧10瓣花"
     },
     {
      "t": "text",
-     "v": "4、@「光之低语者在云顶浮石需要帮助」前往云野右侧隐藏图，跟随蓝色星星指引找到先祖点击图标开始任务，等先祖带着船过来后站上船随船飞一圈即可自动完成"
+     "v": "4、@「在雨林重温先祖的美好回忆」感恩季先祖“挑衅艺伎”，位于雨林蘑菇图，螃蟹洞对面屋檐下方的管道内"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/34b20ee02b884f58a30b9c0830597abf.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/8599d447f9de463ca0547b1cb44ac308.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/3882fbf6548b4936a5c9abc10d82fbbf.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/c840c69564c842688d603e66e5af9cc5.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/9f77322bb96c4a6fb8f418a751518b23.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/f0335200f0334088953580ed0f1c8e83.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/45c1b18754934bb9b54af6a5752ada01.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/2eb0a52a7c56497ba0ac3d939b2151f3.png"
     }
    ],
    "src": "C"
@@ -106,19 +100,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:霞谷雪隐峰"
-    },
-    {
-     "t": "text",
-     "v": "性质:红石"
-    },
-    {
-     "t": "text",
-     "v": "时间:7:08-8:00、13:08-14:00、19:08-20:00、21:08-22:00"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/a74ff117143a4d56bc8c59fdeb72143d.png"
+     "v": "今日无落石"
     }
    ],
    "src": "C"
@@ -136,11 +118,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周日）绚丽彩虹、体型重塑"
+     "v": "魔法:（每周一）烟花魔法"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还0天23小时59分。本周家具（每13周为一轮，这是第9/13周）:厨具套装壁挂（ 25白）、带盖方盒（10白）、洗漱台（40白）、格纹中地毯（18心）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还6天23小时59分。本周家具（每13周为一轮，这是第10/13周）:无盖方盒（10白）、梳妆镜（30白）、双菱格纹中地毯（20心）"
     }
    ],
    "src": "C"
@@ -150,11 +132,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "云野"
+     "v": "雨林"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/00bd68b6d33f4698bc0c6001962b0914.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/18f2cc324c014582a57da9efd7c3131d.png"
     }
    ],
    "src": "C"
@@ -164,11 +146,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "雨林、暮土、禁阁"
+     "v": "霞谷"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/bae9f9a562294766b509a0abee7a2e17.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/f8f400a035c248a0bfa60dc05ddf3926.png"
     }
    ],
    "src": "C"
@@ -182,7 +164,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内，已获得代币:10+15（15为一次性代币）"
+     "v": "包含今日在内，已获得代币:15+15（15为一次性代币）"
     },
     {
      "t": "text",
@@ -202,7 +184,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/a260ffb971924814a8320c78405153e5.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/79777991e405400cae29927f63989337.png"
     }
    ],
    "src": "C"
@@ -212,7 +194,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/be45f4b1e0b34897b6a2392b084cae18.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/6277321fc7e843f6b02c90eab590488e.png"
     }
    ],
    "src": "C"
@@ -222,7 +204,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/c16a2be82ab44187bc5f5040ef9b1477.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/926d8b89426a41818c204be1b0ec01a3.png"
     }
    ],
    "src": "C"
@@ -232,7 +214,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/20/eeb6cb32dd4540c793dd4557c9f3db03.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/4bfb6b9dcbbb4c399b43b1b4ba520704.png"
     }
    ],
    "src": "C"
@@ -242,7 +224,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "天气播报：今日将会有灼热碎片坠落在雪隐峰"
+     "v": "天气播报：今日无碎片降落"
     }
    ],
    "src": "A"
@@ -252,27 +234,27 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 每日任务-与蝴蝶在蝴蝶平原中一起飞翔"
+     "v": "📍 掀螃蟹攻略"
     },
     {
      "t": "text",
-     "v": "【与蝴蝶在蝴蝶平原中一起飞翔】\n位置：云野－蝴蝶平原\n指引：\n1、先前往云野大厅\n2、向前方一直飞穿过云层抵达蝴蝶平原\n3、在蝴蝶平原上与蝴蝶一起飞翔一段时间\n4、任务栏的进度条满后即可完成任务\n1、需要同时满足在蝴蝶平原上、与蝴蝶一起飞翔这两个条件才会累计任务进度\n2、任务未完成可以尝试多飞一会哦~\n视频攻略：\nhttps://ok.166.net/gameyw-gbox/bot/205/20260723/6766edca82263e2372a126cf5197d0a5372121db.mp4\n今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-与蝴蝶在蝴蝶平原中一起飞翔"
+     "v": "【掀螃蟹】\n在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。\n走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~\n今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略"
     },
     {
      "t": "head",
-     "v": "📍 荧光小菇"
+     "v": "📍 每日任务－净化10株黑暗植物"
     },
     {
      "t": "text",
-     "v": "【荧光小菇】\n小贴士：旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务哦)\n地点：荧光小菇是生长在雨林的植物。\n特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。\n今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇"
+     "v": "【每日任务－净化10株黑暗植物】\n1.地点：在雨林与暮土比较容易找到\n2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。\n今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物"
     },
     {
      "t": "head",
-     "v": "📍 每日任务-帮助光之低语者"
+     "v": "📍 挑衅艺人路线"
     },
     {
      "t": "text",
-     "v": "【每日任务－帮助光之低语者】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在风行网道找到光之低语者　｜　光之低语者在云顶浮石需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在风行网道找到光之低语者；\n2、若旅人之前已收集过该先祖，任务会显示为：光之低语者在云顶浮石需要帮助\n今日推荐：珍珠村的两种新玩法你都解锁了吗？https://ds.163.com/feed/6b10ec5f7e55247b7d8702b4/?utm_content=f_ma75.jl.jlctPT.top.yjxppx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-帮助光之低语者"
+     "v": "【先祖-挑衅艺人】\n位置：雨林－荧光森林\n指引：\n1.进入雨林后，一路往前，前往静谧庭院\n2.直走穿过静谧庭院，即可到达荧光森林\n视频指引：\nhttps://ok.166.net/gameyw-gbox/bot/205/20231104/ef8080080e3675665cc1f0a49b271eb321ebad15.mp4\n2、若在指南位置找不到先祖，有可能是因为其他旅人正在收集，可重新进入地图再试试看～\n今日推荐：珍珠季水手服穿搭推荐https://ds.163.com/feed/6adc445c41ead961916265bd/?utm_content=f_ma75.jl.jlctPT.top.vvmmbt&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=挑衅艺人路线"
     },
     {
      "t": "head",
@@ -304,37 +286,6 @@
      "v": "存档源 sky-auto 表面上每天照常提交，但它的上游 KOL「Sky孤独旅人」已于 2026-06-30 宣布停止每日更新，图文从那天起就没变过。下面只保留与今日任务名称匹配的攻略和固定参考；季节蜡烛 / 大蜡烛 / 免费魔法等每天会变的内容已自动隐藏。"
     }
    ],
-   "src": "B"
-  },
-  {
-   "title": "🗂️ 任务四：向一位朋友招手 0/1",
-   "blocks": [
-    {
-     "t": "note",
-     "v": "存档内容（素材 2026-06-30，与今日任务匹配），仅供参考"
-    },
-    {
-     "t": "text",
-     "v": "完成方法："
-    },
-    {
-     "t": "text",
-     "v": "点击屏幕上方中间动作栏 找到招手动作 面对好友 点击并完成招手即可"
-    },
-    {
-     "t": "head",
-     "v": "注：1～6级招手动作均可完成"
-    },
-    {
-     "t": "img",
-     "v": "https://img.166.net/reunionpub/1_kol_20260106_8aafd8f0602cf514c59b93fc26516bb0"
-    },
-    {
-     "t": "img",
-     "v": "https://img.166.net/reunionpub/1_kol_20260518_f04adc529e92fd1f82d458cf6c3f3279"
-    }
-   ],
-   "kind": "archive",
    "src": "B"
   },
   {
