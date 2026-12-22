@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21 09:34:19",
- "today": "2026-12-21",
+ "generated_at": "2026-12-22 03:43:39",
+ "today": "2026-12-22",
  "sources": [
   {
    "key": "A",
@@ -9,13 +9,14 @@
    "ok": true,
    "updated": "2026年12月21日 11:59:28",
    "content_date": "2026-12-21",
-   "error": ""
+   "error": "",
+   "stale": true
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/12298934.html",
-   "list_label": "《光·遇》12.21每日任务攻略！",
+   "url": "https://www.9game.cn/skygy/12301550.html",
+   "list_label": "《光·遇》12.22每日任务攻略.",
    "ok": true,
    "updated": null,
    "content_date": null,
@@ -32,7 +33,9 @@
    "stale": true
   }
  ],
- "warnings": [],
+ "warnings": [
+  "SkyDailyInfo 的内容日期是 2026-12-21，不是今天"
+ ],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
@@ -62,35 +65,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「向一位朋友做动作」好友做任意动作"
+     "v": "1、「在圆梦村拜访温泉」前往霞谷圆梦村，在圆梦村向导身后的山顶找到温泉并停留60秒"
     },
     {
      "t": "text",
-     "v": "2、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
+     "v": "2、「收集30点烛光」"
     },
     {
      "t": "text",
-     "v": "3、「净化10株黑暗植物」烧10瓣花"
+     "v": "3、「向一位朋友招手」面向好友做招手动作"
     },
     {
      "t": "text",
-     "v": "4、@「在雨林重温先祖的美好回忆」感恩季先祖“挑衅艺伎”，位于雨林蘑菇图，螃蟹洞对面屋檐下方的管道内"
+     "v": "4、@「健忘说书人在圆梦村，需要帮助回忆起一个故事」前往霞谷圆梦村找到健忘说书人先祖开启任务，按蓝星星指引前往圆梦村温泉处打开相机并固定机位，让光崽与温泉（大蜡烛）同框、待白圈完全贴合取景器后拍照，最后返回先祖处提交照片"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/8599d447f9de463ca0547b1cb44ac308.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/a5da4d6cca584043842c9cf95e72879a.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/c840c69564c842688d603e66e5af9cc5.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/2e134e585563408f834d1a5a01d35151.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/f0335200f0334088953580ed0f1c8e83.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/f4b5888557904dd7b36ece9d362b652c.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/2eb0a52a7c56497ba0ac3d939b2151f3.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/7e40df10955e4056a2f7a1ba8bba00e0.png"
     }
    ],
    "src": "C"
@@ -118,11 +121,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周一）烟花魔法"
+     "v": "魔法:（每周二）光能药剂"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还6天23小时59分。本周家具（每13周为一轮，这是第10/13周）:无盖方盒（10白）、梳妆镜（30白）、双菱格纹中地毯（20心）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还5天23小时59分。本周家具（每13周为一轮，这是第10/13周）:无盖方盒（10白）、梳妆镜（30白）、双菱格纹中地毯（20心）"
     }
    ],
    "src": "C"
@@ -132,11 +135,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "雨林"
+     "v": "霞谷"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/18f2cc324c014582a57da9efd7c3131d.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/4768a85798544cb7bfe56c8fa5c83894.png"
     }
    ],
    "src": "C"
@@ -146,11 +149,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "霞谷"
+     "v": "暮土"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/f8f400a035c248a0bfa60dc05ddf3926.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/d388c005c3d64f7f9b5fafea283cef58.png"
     }
    ],
    "src": "C"
@@ -164,7 +167,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内，已获得代币:15+15（15为一次性代币）"
+     "v": "包含今日在内，已获得代币:20+15（15为一次性代币）"
     },
     {
      "t": "text",
@@ -184,7 +187,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/79777991e405400cae29927f63989337.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/9e806dcb115d401b9d8e451cc580e908.png"
     }
    ],
    "src": "C"
@@ -194,7 +197,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/6277321fc7e843f6b02c90eab590488e.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/34251d21b85448ec90a5f5b2f9ac1002.png"
     }
    ],
    "src": "C"
@@ -204,7 +207,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/926d8b89426a41818c204be1b0ec01a3.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/141611c9169e4676bf6534b33572a647.png"
     }
    ],
    "src": "C"
@@ -214,7 +217,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/21/4bfb6b9dcbbb4c399b43b1b4ba520704.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/22/27c941303cb642b0921e6abbba6ad634.png"
     }
    ],
    "src": "C"
