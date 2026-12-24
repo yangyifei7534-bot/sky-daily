@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 01:44:22",
+ "generated_at": "2026-12-24 08:31:27",
  "today": "2026-12-24",
  "sources": [
   {
@@ -7,21 +7,19 @@
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2026年12月23日 12:50:09",
-   "content_date": "2026-12-23",
-   "error": "",
-   "stale": true
+   "updated": "2026年12月24日 12:55:14",
+   "content_date": "2026-12-24",
+   "error": ""
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12310198.html",
+   "list_label": "《光·遇》12.24每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "error": ""
   },
   {
    "key": "B",
@@ -34,30 +32,26 @@
    "stale": true
   }
  ],
- "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "SkyDailyInfo 的内容日期是 2026-12-23，不是今天",
-  "9game 九游 本次抓取失败，已沿用上次数据（时间未知），等下次运行自动恢复"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
    "blocks": [
     {
      "t": "text",
-     "v": "1. 拾起一只螃蟹"
+     "v": "1. 向一位玩家鞠躬"
     },
     {
      "t": "text",
-     "v": "2. 在荧光小菇旁回复能量"
+     "v": "2. 点燃20根蜡烛"
     },
     {
      "t": "text",
-     "v": "3. 向一位朋友做个动作"
+     "v": "3. 净化10株黑暗植物"
     },
     {
      "t": "text",
-     "v": "4. 找到一名位于暮土的先祖"
+     "v": "4. 在水母上回复能量"
     }
    ],
    "kind": "tasks",
@@ -68,35 +62,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
+     "v": "1、「向一位玩家鞠躬」面向任意玩家做鞠躬动作"
     },
     {
      "t": "text",
-     "v": "2、「在荧光小菇恢复能量」完全没有能量后靠近荧光蘑菇"
+     "v": "2、「点燃20根蜡烛」"
     },
     {
      "t": "text",
-     "v": "3、「向一位朋友做动作」好友做任意动作"
+     "v": "3、「净化10株黑暗植物」烧10瓣花"
     },
     {
      "t": "text",
-     "v": "4、「在暮土重温先祖的美好回忆」暮土图一，破庙之前一点平台上"
+     "v": "4、「在水母上恢复能量」完全耗空能量后靠近可回能水母"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/230991b34d4c495cb55b3e06de961a9c.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/1df52d9237c340e8a4b6c87b7b1c7686.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/8057d980595742ef93b09463bcbaef74.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/566bb1c28d2d4b1bbda8fe8f4cdb424f.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/69f49bc5ea044d2cb9314940e89a5c65.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/9b9bd1b3452149ebae3124a16620ac4e.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/a7c393a503fc479c956a99e26843c978.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/1c25d174064d49bcb30a9221abb45da5.png"
     }
    ],
    "src": "C"
@@ -106,19 +100,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:云野三塔图"
-    },
-    {
-     "t": "text",
-     "v": "性质:黑石"
-    },
-    {
-     "t": "text",
-     "v": "时间:9:08-10:00、15:08-16:00、21:08-22:00"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/4a1c040b5e6242da85276c82486ddfb6.png"
+     "v": "今日无落石"
     }
    ],
    "src": "C"
@@ -136,11 +118,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周三）璀璨之星"
+     "v": "魔法:（每周四）漂浮魔法"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还4天23小时59分。本周家具（每13周为一轮，这是第10/13周）:无盖方盒（10白）、梳妆镜（30白）、双菱格纹中地毯（20心）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还3天23小时59分。本周家具（每13周为一轮，这是第10/13周）:无盖方盒（10白）、梳妆镜（30白）、双菱格纹中地毯（20心）"
     }
    ],
    "src": "C"
@@ -150,11 +132,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "暮土"
+     "v": "禁阁"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/7a5e379e539541f48deca9ce8316d280.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/4e65e80f13ab4ebb9f25a61646d9341e.png"
     }
    ],
    "src": "C"
@@ -164,11 +146,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "禁阁"
+     "v": "云野"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/e0f4c7c4d94e4574be166b9278848f80.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/6fb49cc3d7cf4434b1ea89e16fdccf14.png"
     }
    ],
    "src": "C"
@@ -194,7 +176,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/92f4af9f256248a1a1dd15b39d62194b.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/76eee981cd604e6eb7fed585c9de0144.png"
     },
     {
      "t": "text",
@@ -202,7 +184,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/916aea948e2a46cca7c8498e672acd79.gif"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/5e2acc5a084f4454aff9a25263c7cec7.gif"
     }
    ],
    "src": "C"
@@ -216,7 +198,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内，已获得代币:25+15（15为一次性代币）"
+     "v": "包含今日在内，已获得代币:30+15（15为一次性代币）"
     },
     {
      "t": "text",
@@ -236,7 +218,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/afe64d8d467e4c1cae14b7c4216a5883.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/e0d7fd30564e4c0ea8d7eb59963dd7a0.png"
     }
    ],
    "src": "C"
@@ -246,7 +228,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/2483e2fc6d884be88c6f54ba9efd2c5b.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/2e75db7f2cb448b695d1d6071041512c.png"
     }
    ],
    "src": "C"
@@ -256,7 +238,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/b8be8466231d4cec819960d911c75e90.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/c1a174ae95bb4efa8e071ea85e3acb4c.png"
     }
    ],
    "src": "C"
@@ -266,7 +248,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/23/763638f1a74340579d1e4b56b68cc5d7.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/24/06031b53687047a8a40b6342683b02ab.png"
     }
    ],
    "src": "C"
@@ -276,7 +258,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "天气播报：今日将会有冷却碎片坠落在仙乡"
+     "v": "天气播报：今日无碎片降落"
     }
    ],
    "src": "A"
@@ -286,27 +268,19 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 掀螃蟹攻略"
+     "v": "📍 每日任务－净化10株黑暗植物"
     },
     {
      "t": "text",
-     "v": "【掀螃蟹】\n在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。\n走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~\n今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略"
+     "v": "【每日任务－净化10株黑暗植物】\n1.地点：在雨林与暮土比较容易找到\n2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。\n今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物"
     },
     {
      "t": "head",
-     "v": "📍 荧光小菇"
+     "v": "📍 每日任务·在水母上恢复能量"
     },
     {
      "t": "text",
-     "v": "【荧光小菇】\n小贴士：旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务哦)\n地点：荧光小菇是生长在雨林的植物。\n特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。\n今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇"
-    },
-    {
-     "t": "head",
-     "v": "📍 每日任务-找到一名位于暮土的先祖"
-    },
-    {
-     "t": "text",
-     "v": "【每日任务-找到一名位于暮土的先祖】\n1.前往暮土\n2.任意收集一个位于暮土的先祖均可以完成任务　　>>暮土常驻先祖位置\n今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-找到一名位于暮土的先祖"
+     "v": "【每日任务－在水母上恢复能量】\n位置：密林遗迹(水母图)\n步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母\n注意：几乎消耗完能量后再跳上水母会更容易完成任务哦\n今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务·在水母上恢复能量"
     },
     {
      "t": "head",
