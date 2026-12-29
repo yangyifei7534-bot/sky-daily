@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 02:02:49",
+ "generated_at": "2026-12-29 09:54:19",
  "today": "2026-12-29",
  "sources": [
   {
@@ -7,21 +7,19 @@
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2026年12月28日 12:50:42",
-   "content_date": "2026-12-28",
-   "error": "",
-   "stale": true
+   "updated": "2026年12月29日 13:57:29",
+   "content_date": "2026-12-29",
+   "error": ""
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12325106.html",
+   "list_label": "《光·遇》12.29每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "error": ""
   },
   {
    "key": "B",
@@ -34,30 +32,26 @@
    "stale": true
   }
  ],
- "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "SkyDailyInfo 的内容日期是 2026-12-28，不是今天",
-  "9game 九游 本次抓取失败，已沿用上次数据（时间未知），等下次运行自动恢复"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
    "blocks": [
     {
      "t": "text",
-     "v": "1. 向一位玩家招手"
+     "v": "1. 在禁阁第二层冥想"
     },
     {
      "t": "text",
-     "v": "2. 拾起一只螃蟹"
+     "v": "2. 接受一位朋友的礼物"
     },
     {
      "t": "text",
-     "v": "3. 和陌生人一起坐在长凳上"
+     "v": "3. 收集30点烛火"
     },
     {
      "t": "text",
-     "v": "4. 帮助焦虑渔夫"
+     "v": "4. 向一位朋友招手"
     }
    ],
    "kind": "tasks",
@@ -68,35 +62,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「向一位朋友招手」面向好友做招手动作"
+     "v": "1、「在禁阁二层祈祷」在禁阁二层四人门对面的石碑前光圈处打坐并冥想"
     },
     {
      "t": "text",
-     "v": "2、「拾起一只螃蟹」在螃蟹周围长按自己大叫掀翻螃蟹后，点击手掌图标将螃蟹抱起即可"
+     "v": "2、「接受一位朋友的礼物」收一颗心或心火"
     },
     {
      "t": "text",
-     "v": "3、「和陌生人坐在长椅上」字面意义"
+     "v": "3、「收集30点烛光」"
     },
     {
      "t": "text",
-     "v": "4、「笨拙水手在藏宝岛礁需要一些帮助」需先收集潜海季笨拙水手先祖；从暮土大厅右侧码头坐船前往藏宝岛礁，在船后方小岛找到先祖点击头上图标开启任务，点击头上音符打开乐器跟随乐谱演奏（或直接点右上角叉关闭）即可完成"
+     "v": "4、「向一位朋友招手」面向好友做招手动作"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/cee7f94dab2745ab9fb64a4f84e3e1e5.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/c30f31778a4740faaa193d01669f9399.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/2b3a3347bbe74bd2a76df1fa6b959c88.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/bd558b1fbfec42bb84d3e6ad7ac19e5b.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/b337365760644bc99bc99fa896ea44a2.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/632a6784be8f4518b52adf9f572c294b.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/ad51f9904f8648829fcc461fd0d1c2e1.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/3b45741759274ee0994c4af15295ca05.png"
     }
    ],
    "src": "C"
@@ -124,11 +118,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周一）烟花魔法"
+     "v": "魔法:（每周二）光能药剂"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还6天23小时59分。本周家具（每13周为一轮，这是第11/13周）:杯子壁挂（20白）、毛巾壁挂（15白）、圆形中地毯（70白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还5天23小时59分。本周家具（每13周为一轮，这是第11/13周）:杯子壁挂（20白）、毛巾壁挂（15白）、圆形中地毯（70白）"
     }
    ],
    "src": "C"
@@ -138,11 +132,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "暮土"
+     "v": "禁阁"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/f561884cc1284f6e86f47c643fd5812b.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/52c463e6748d40ba9d32110b45e9423c.png"
     }
    ],
    "src": "C"
@@ -152,45 +146,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "霞谷"
+     "v": "暮土"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/031b477ab23147af956cb0d7f6e88e9e.png"
-    }
-   ],
-   "src": "C"
-  },
-  {
-   "title": "🎉 复刻先祖",
-   "blocks": [
-    {
-     "t": "text",
-     "v": "复刻时间:2026.12.24 - 2027.12.28"
-    },
-    {
-     "t": "text",
-     "v": "复刻先祖:感恩季-跳跃舞者"
-    },
-    {
-     "t": "text",
-     "v": "复刻物品:红狐狸面具（可染色）、手摇铃（8键乐器）"
-    },
-    {
-     "t": "text",
-     "v": "预估兑换树"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/3b3aa6ae7ca9434a93c5f5db7a7e9cac.png"
-    },
-    {
-     "t": "text",
-     "v": "动作展示"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/2f73a87ff6d743398a78b0ba826aa04a.gif"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/f5fec7c429464899b798ab327539efba.png"
     }
    ],
    "src": "C"
@@ -204,7 +164,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内，已获得代币:50+15（15为一次性代币）"
+     "v": "包含今日在内，已获得代币:55+15（15为一次性代币）"
     },
     {
      "t": "text",
@@ -224,7 +184,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/4438bf1a344548edaae8816bc2cbcde9.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/d36a1c8143ba4f13ab4c5cbad87f0e1f.png"
     }
    ],
    "src": "C"
@@ -234,7 +194,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/e6490218ab2044baa54e32b157781f3c.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/945d74a4bd464e9596fe7e110c9d5308.png"
     }
    ],
    "src": "C"
@@ -244,7 +204,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/2f8057cf0d08474ca8c08277d60ad181.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/861dc0adeefb4cf898893ce8da80c7e9.png"
     }
    ],
    "src": "C"
@@ -254,7 +214,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/28/238d17e492d64675889e2cdfb2805d4a.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/29/e49ca75d4a85434b94fc89955c2a527a.png"
     }
    ],
    "src": "C"
@@ -274,19 +234,11 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 掀螃蟹攻略"
+     "v": "📍 在禁阁第二层冥想"
     },
     {
      "t": "text",
-     "v": "【掀螃蟹】\n在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。\n走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~\n今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略"
-    },
-    {
-     "t": "head",
-     "v": "📍 每日任务－帮助焦虑渔夫"
-    },
-    {
-     "t": "text",
-     "v": "【每日任务－帮助焦虑渔夫】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在藏宝岛礁找到焦虑渔夫　｜　焦虑渔夫在藏宝岛礁需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在藏宝岛礁找到焦虑渔夫；\n2、若旅人之前已收集过该先祖，任务会显示为：焦虑渔夫在藏宝岛礁需要帮助\n今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助焦虑渔夫"
+     "v": "【每日任务－在禁阁第二层冥想】\n位置：禁阁－禁阁二层\n指引：\n进入禁阁后，往前走，通过机关电梯一路向上\n视频指引：\nhttps://ok.166.net/gameyw-gbox/bot/205/20260722/67631bde6eb6480f54ffa25bad3023e215ae511e.mp4\n今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=在禁阁第二层冥想"
     },
     {
      "t": "head",
@@ -321,7 +273,7 @@
    "src": "B"
   },
   {
-   "title": "🗂️ 任务三：和陌生人一起坐在长凳上 0/1",
+   "title": "🗂️ 任务二：收集30点烛火 0/30",
    "blocks": [
     {
      "t": "note",
@@ -333,15 +285,15 @@
     },
     {
      "t": "text",
-     "v": "和陌生玩家一起坐在石凳上即可完成"
+     "v": "1.领取任务"
     },
     {
-     "t": "head",
-     "v": "注：除晨岛和遇境外 其他地图大厅前均有石凳"
+     "t": "text",
+     "v": "2.靠近地图当中 点燃的蜡烛上方的烛光/净化黑暗植物后的烛光 收集30滴即可"
     },
     {
      "t": "img",
-     "v": "https://img.166.net/reunionpub/1_kol_20260630_ff8f579be1febf1e09f4269958b301e0"
+     "v": "https://img.166.net/reunionpub/1_kol_20251006_904146ea633d7507084b73346fe1b462.png"
     }
    ],
    "kind": "archive",
