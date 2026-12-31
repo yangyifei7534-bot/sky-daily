@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 02:19:29",
+ "generated_at": "2026-12-31 09:45:33",
  "today": "2026-12-31",
  "sources": [
   {
@@ -7,21 +7,19 @@
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2026年12月30日 12:58:53",
-   "content_date": "2026-12-30",
-   "error": "",
-   "stale": true
+   "updated": "2026年12月31日 13:01:28",
+   "content_date": "2026-12-31",
+   "error": ""
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12331949.html",
+   "list_label": "《光·遇》12.31每日任务攻略.",
    "ok": true,
    "updated": null,
    "content_date": null,
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "error": ""
   },
   {
    "key": "B",
@@ -34,30 +32,26 @@
    "stale": true
   }
  ],
- "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "SkyDailyInfo 的内容日期是 2026-12-30，不是今天",
-  "9game 九游 本次抓取失败，已沿用上次数据（时间未知），等下次运行自动恢复"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
    "blocks": [
     {
      "t": "text",
-     "v": "1. 在蝴蝶平原的神坛旁冥想"
+     "v": "1. 点亮一位玩家"
     },
     {
      "t": "text",
-     "v": "2. 净化10株黑暗植物"
+     "v": "2. 向一位玩家招手"
     },
     {
      "t": "text",
-     "v": "3. 点燃20根蜡烛"
+     "v": "3. 和陌生人一起坐在长凳上"
     },
     {
      "t": "text",
-     "v": "4. 帮助翻滚捣蛋鬼"
+     "v": "4. 在雨林神殿的栖光雨坛旁冥想"
     }
    ],
    "kind": "tasks",
@@ -68,35 +62,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「在蝴蝶平原冥想」云野图一左手边半圆形小山包入口前面一点"
+     "v": "1、「点亮一位玩家玩家」抓一个小黑并和他点火"
     },
     {
      "t": "text",
-     "v": "2、「净化10株黑暗植物」烧10瓣花"
+     "v": "2、「向一位朋友招手」面向好友做招手动作"
     },
     {
      "t": "text",
-     "v": "3、「点燃20根蜡烛」"
+     "v": "3、「和陌生人坐在长椅上」字面意义"
     },
     {
      "t": "text",
-     "v": "4、「翻滚捣蛋鬼在幽光山洞需要一些帮助」需先收集夜行季“翻滚捣蛋鬼”先祖（未收集可前往黑夜晨岛收集），前往云野左侧隐藏图找到翻滚捣蛋鬼点击头上任务图标开启任务，再点先祖头上牵手图标跟随完成后续步骤"
+     "v": "4、「在雨林神庙冥想」在雨林神庙打坐开门后右前方树干从中的石碑前光圈处打坐并留言"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/9bea126f2fda4c8f8053bc2e3c10cba2.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/9374924842a74ae7a251139ae74379ed.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/fb59dbd677ee4dd29018c18c725295d7.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/5f80041ec7ad46729e7636f94d4d8f1c.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/b191fd53b85b41b69cfd6220cb0c561a.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/957962fd16c84662bada101f8e412727.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/1446ca280aaa457cab76a18b968b33bd.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/c0359062808e4950a77d6313b23a610d.png"
     }
    ],
    "src": "C"
@@ -106,19 +100,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "位置:霞谷滑冰场"
-    },
-    {
-     "t": "text",
-     "v": "性质:黑石"
-    },
-    {
-     "t": "text",
-     "v": "时间:9:08-10:00、15:08-16:00、21:08-22:00"
-    },
-    {
-     "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/4d969f665a4c437fa1af0b741c3965c2.png"
+     "v": "今日无落石"
     }
    ],
    "src": "C"
@@ -136,11 +118,11 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周三）璀璨之星"
+     "v": "魔法:（每周四）漂浮魔法"
     },
     {
      "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还4天23小时59分。本周家具（每13周为一轮，这是第11/13周）:杯子壁挂（20白）、毛巾壁挂（15白）、圆形中地毯（70白）"
+     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还3天23小时59分。本周家具（每13周为一轮，这是第11/13周）:杯子壁挂（20白）、毛巾壁挂（15白）、圆形中地毯（70白）"
     }
    ],
    "src": "C"
@@ -150,11 +132,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "云野"
+     "v": "雨林"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/067e4babdf894b6a8f3865a0a7a8f334.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/6615310d7a394e1eb1b1839e28f2f2a4.png"
     }
    ],
    "src": "C"
@@ -164,11 +146,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "禁阁"
+     "v": "云野"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/ccf157baf1924d119f37e48ea36dfeeb.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/a3154d4d37244a729d39f003abc315e4.png"
     }
    ],
    "src": "C"
@@ -182,7 +164,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内，已获得代币:60+15（15为一次性代币）"
+     "v": "包含今日在内，已获得代币:65+15（15为一次性代币）"
     },
     {
      "t": "text",
@@ -202,7 +184,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/c64a68cf41cc46518e08fd38da8bc4ba.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/2d42e5ad9fbb480a9d3dfa45ff2eed52.png"
     }
    ],
    "src": "C"
@@ -212,7 +194,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/b6bbc99617d64e28abb83347378f4510.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/cdad9e7366724d9f81463a9a75e7a78a.png"
     }
    ],
    "src": "C"
@@ -222,7 +204,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/b96a5c5aa3144a0a984c532c1ae933d8.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/7a2b4c63c4704641a4b2c7f25dcdc394.png"
     }
    ],
    "src": "C"
@@ -232,7 +214,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/30/b8e5b69a880243e882473b7b926aab08.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2026/12/31/b695b16f998d41b6a0296a225e6f6670.png"
     }
    ],
    "src": "C"
@@ -242,7 +224,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "天气播报：今日将会有冷却碎片坠落在滑冰场"
+     "v": "天气播报：今日无碎片降落"
     }
    ],
    "src": "A"
@@ -252,19 +234,11 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 每日任务－在蝴蝶平原冥想"
+     "v": "📍 每日任务－在雨林的神庙内冥想"
     },
     {
      "t": "text",
-     "v": "【每日任务－在蝴蝶平原冥想】\n任务：在蝴蝶平原冥想\n位置：在云野－蝴蝶平原\n步骤：进入云野大厅后往下飞下即是蝴蝶平原，着陆后往前方跑即可看到\n今日推荐：宴会节最推荐换的发型，怎么搭都好看https://ds.163.com/feed/6b31aae591089a6195efc431/?utm_content=f_ma75.jl.jlctPT.top.jd4gay&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在蝴蝶平原冥想"
-    },
-    {
-     "t": "head",
-     "v": "📍 每日任务－帮助翻滚捣蛋鬼"
-    },
-    {
-     "t": "text",
-     "v": "【每日任务－帮助翻滚捣蛋鬼】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在远古码头找到翻滚捣蛋鬼　｜　翻滚捣蛋鬼在幽光山洞需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在远古码头找到翻滚捣蛋鬼；\n2、若旅人之前已收集过该先祖，任务会显示为：翻滚捣蛋鬼在幽光山洞需要帮助"
+     "v": "【每日任务－在雨林的神庙内冥想】\n任务：在雨林的神庙内冥想\n位置：在雨林－终点图树后方\n步骤：进入雨林的终点图后，往前走一点点，在右方的树后面\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260807/410e964288fbbe080f632e3f905af0922b15e866.mp4\n今日推荐：宴会节代币斗篷8套穿搭参考～https://ds.163.com/feed/6b2cb87f5ba6f344b72050e6/?utm_content=f_ma75.jl.jlctPT.top.ftcdg8&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在雨林的神庙内冥想"
     },
     {
      "t": "head",
@@ -296,6 +270,64 @@
      "v": "存档源 sky-auto 表面上每天照常提交，但它的上游 KOL「Sky孤独旅人」已于 2026-06-30 宣布停止每日更新，图文从那天起就没变过。下面只保留与今日任务名称匹配的攻略和固定参考；季节蜡烛 / 大蜡烛 / 免费魔法等每天会变的内容已自动隐藏。"
     }
    ],
+   "src": "B"
+  },
+  {
+   "title": "🗂️ 任务三：和陌生人一起坐在长凳上 0/1",
+   "blocks": [
+    {
+     "t": "note",
+     "v": "存档内容（素材 2026-06-30，与今日任务匹配），仅供参考"
+    },
+    {
+     "t": "text",
+     "v": "完成方法："
+    },
+    {
+     "t": "text",
+     "v": "和陌生玩家一起坐在石凳上即可完成"
+    },
+    {
+     "t": "head",
+     "v": "注：除晨岛和遇境外 其他地图大厅前均有石凳"
+    },
+    {
+     "t": "img",
+     "v": "https://img.166.net/reunionpub/1_kol_20260630_ff8f579be1febf1e09f4269958b301e0"
+    }
+   ],
+   "kind": "archive",
+   "src": "B"
+  },
+  {
+   "title": "🗂️ 任务四：向一位朋友招手 0/1",
+   "blocks": [
+    {
+     "t": "note",
+     "v": "存档内容（素材 2026-06-30，与今日任务匹配），仅供参考"
+    },
+    {
+     "t": "text",
+     "v": "完成方法："
+    },
+    {
+     "t": "text",
+     "v": "点击屏幕上方中间动作栏 找到招手动作 面对好友 点击并完成招手即可"
+    },
+    {
+     "t": "head",
+     "v": "注：1～6级招手动作均可完成"
+    },
+    {
+     "t": "img",
+     "v": "https://img.166.net/reunionpub/1_kol_20260106_8aafd8f0602cf514c59b93fc26516bb0"
+    },
+    {
+     "t": "img",
+     "v": "https://img.166.net/reunionpub/1_kol_20260518_f04adc529e92fd1f82d458cf6c3f3279"
+    }
+   ],
+   "kind": "archive",
    "src": "B"
   },
   {
