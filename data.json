@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 02:50:54",
+ "generated_at": "2027-01-02 10:02:37",
  "today": "2027-01-02",
  "sources": [
   {
@@ -7,21 +7,19 @@
    "name": "SkyDailyInfo",
    "url": "https://raw.githubusercontent.com/oivio-up/SkyDailyInfo/main/README.md",
    "ok": true,
-   "updated": "2027年01月01日 13:25:38",
-   "content_date": "2027-01-01",
-   "error": "",
-   "stale": true
+   "updated": "2027年01月02日 12:53:33",
+   "content_date": "2027-01-02",
+   "error": ""
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/",
+   "url": "https://www.9game.cn/skygy/12338422.html",
+   "list_label": "《光·遇》1.2每日任务攻略！",
    "ok": true,
    "updated": null,
    "content_date": null,
-   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-   "stale": true,
-   "reused": true
+   "error": ""
   },
   {
    "key": "B",
@@ -34,30 +32,26 @@
    "stale": true
   }
  ],
- "warnings": [
-  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
-  "SkyDailyInfo 的内容日期是 2027-01-01，不是今天",
-  "9game 九游 本次抓取失败，已沿用上次数据（时间未知），等下次运行自动恢复"
- ],
+ "warnings": [],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
    "blocks": [
     {
      "t": "text",
-     "v": "1. 向一位玩家鞠躬"
+     "v": "1. 在黑水港湾的沉船上冥想"
     },
     {
      "t": "text",
-     "v": "2. 在水母上回复能量"
+     "v": "2. 收集30点烛火"
     },
     {
      "t": "text",
-     "v": "3. 接受一位朋友的礼物"
+     "v": "3. 在荧光小菇旁回复能量"
     },
     {
      "t": "text",
-     "v": "4. 帮助健忘说书人"
+     "v": "4. 帮助笨拙水手"
     }
    ],
    "kind": "tasks",
@@ -68,35 +62,35 @@
    "blocks": [
     {
      "t": "text",
-     "v": "1、「点亮一位玩家玩家」抓一个小黑并和他点火"
+     "v": "1、「在沉船冥想」暮土沉船，沉船内中间一层"
     },
     {
      "t": "text",
-     "v": "2、「在水母上恢复能量」完全耗空能量后靠近可回能水母"
+     "v": "2、「收集30点烛光」"
     },
     {
      "t": "text",
-     "v": "3、「接受一位朋友的礼物」收一颗心或心火"
+     "v": "3、「在荧光小菇恢复能量」完全没有能量后靠近荧光蘑菇"
     },
     {
      "t": "text",
-     "v": "4、「健忘说书人在圆梦村需要一些帮助」前往霞谷圆梦村找到先祖开启任务，跟随蓝星星指引在先祖对面房子后方拾取书本并交还给先祖即可"
+     "v": "4、「笨拙水手在藏宝岛礁需要一些帮助」进入暮土大厅右侧码头坐船前往藏宝岛礁，在向导船上点击笨拙水手先祖开启任务，烧掉船体上的黑暗植物即可完成（需先收集潜海季笨拙水手先祖）"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/36c92f77b49b41d8b2746925282ffd63.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/30e3a929391b4ea398e88193959e8fe7.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/cba3cc4cb1d346218ae8297f98dd2db7.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/8ef9a0795337480a8c7d00db5176ac1a.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/04cd300a4bed4e63b3473bca16ea77dd.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/e6c5202eddd54e3b92b2774d7788ab6d.png"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/fc6c21ad59504a858a04e3ecb6f605df.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/f5ba2e3a02674a10aeb535d407b3fc11.png"
     }
    ],
    "src": "C"
@@ -106,7 +100,19 @@
    "blocks": [
     {
      "t": "text",
-     "v": "今日无落石"
+     "v": "位置:禁阁水母湾"
+    },
+    {
+     "t": "text",
+     "v": "性质:红石"
+    },
+    {
+     "t": "text",
+     "v": "时间:10:08-11:00、14:08-15:00、19:08-20:00、22:08-23:00"
+    },
+    {
+     "t": "img",
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/8c24f675d3e843e4ad91f399f0b81786.png"
     }
    ],
    "src": "C"
@@ -116,7 +122,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "魔法工坊［遇境/方舟/云巢魔法商店]  常规"
+     "v": "魔法工坊［遇境/方舟/云巢魔法商店]"
+    },
+    {
+     "t": "text",
+     "v": "常规"
     },
     {
      "t": "text",
@@ -124,11 +134,7 @@
     },
     {
      "t": "text",
-     "v": "魔法:（每周五）大只佬、小不点"
-    },
-    {
-     "t": "text",
-     "v": "筑巢工坊家具柜台每周一刷新，距离下次刷新还2天23小时59分。本周家具（每13周为一轮，这是第11/13周）:杯子壁挂（20白）、毛巾壁挂（15白）、圆形中地毯（70白）"
+     "v": "魔法:（每周六）长大成人、返老还童筑巢工坊家具柜台每周一刷新，距离下次刷新还1天23小时59分。本周家具（每13周为一轮，这是第11/13周）:杯子壁挂（20白）、毛巾壁挂（15白）、圆形中地毯（70白）"
     }
    ],
    "src": "C"
@@ -138,11 +144,11 @@
    "blocks": [
     {
      "t": "text",
-     "v": "霞谷"
+     "v": "暮土"
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/1216f4e36fc8470fa9c2aa2045c03142.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/d07b4b01f838436c8e37ed9680495773.png"
     }
    ],
    "src": "C"
@@ -156,7 +162,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/8f00635b239145f5a649dc2cc88a28b8.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/1ef98317206848e3a5d7cb67e1a5ad8e.png"
     }
    ],
    "src": "C"
@@ -170,7 +176,7 @@
     },
     {
      "t": "text",
-     "v": "包含今日在内，已获得代币:70+15（15为一次性代币）"
+     "v": "包含今日在内，已获得代币:75+15（15为一次性代币）"
     },
     {
      "t": "text",
@@ -190,7 +196,7 @@
     },
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/c4726eb22ac64e078b04a192f785e337.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/cc3cb537d97244c59feaf146f2691cac.png"
     }
    ],
    "src": "C"
@@ -200,7 +206,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/b45b4307d887499594a3a0f8ac32d3eb.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/68820d521dd542c09b729657d655af96.png"
     }
    ],
    "src": "C"
@@ -210,7 +216,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/21ffd76a49a94ee5b84c0e43e0f85ca1.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/8203aefc7f114d2b813efee0c1f3697d.png"
     }
    ],
    "src": "C"
@@ -220,7 +226,7 @@
    "blocks": [
     {
      "t": "img",
-     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/01/0cc5a6fa96a349ab870adf686211c8fd.png"
+     "v": "https://cdn.9game.cn/ieu-gdc-mng/27594/files/2027/01/02/db71704584f1407c95194113e259d69c.png"
     }
    ],
    "src": "C"
@@ -230,7 +236,7 @@
    "blocks": [
     {
      "t": "text",
-     "v": "天气播报：今日无碎片降落"
+     "v": "天气播报：大部分地区地区夜间晴朗，星光沙漠一隅将会有灼热碎片降落"
     }
    ],
    "src": "A"
@@ -240,19 +246,27 @@
    "blocks": [
     {
      "t": "head",
-     "v": "📍 每日任务·在水母上恢复能量"
+     "v": "📍 每日任务－在黑水港湾的沉船上冥想"
     },
     {
      "t": "text",
-     "v": "【每日任务－在水母上恢复能量】\n位置：密林遗迹(水母图)\n步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母\n注意：几乎消耗完能量后再跳上水母会更容易完成任务哦\n今日推荐：宴会节最推荐换的发型，怎么搭都好看https://ds.163.com/feed/6b31aae591089a6195efc431/?utm_content=f_ma75.jl.jlctPT.top.jd4gay&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务·在水母上恢复能量"
+     "v": "【每日任务－在黑水港湾的沉船上冥想】\n任务：在黑水港湾的沉船上冥想\n位置：暮土黑水港湾(沉船图)－沉船里\n步骤：进入暮土后在第二个地图进入黑水港湾，前往沉船里即可找到冥想点\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260721/cd37ce37b98f363f10a57461122962012528eab5.mp4\n今日推荐：宴会节代币斗篷8套穿搭参考～https://ds.163.com/feed/6b2cb87f5ba6f344b72050e6/?utm_content=f_ma75.jl.jlctPT.top.ftcdg8&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在黑水港湾的沉船上冥想"
     },
     {
      "t": "head",
-     "v": "📍 每日任务－帮助健忘说书人"
+     "v": "📍 荧光小菇"
     },
     {
      "t": "text",
-     "v": "【每日任务－帮助健忘说书人】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在圆梦村剧场找到健忘说书人　｜　健忘说书人在圆梦村需要帮忙\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在圆梦村剧场找到健忘说书人；\n2、若旅人之前已收集过该先祖，任务会显示为：健忘说书人在在圆梦村需要帮忙\n今日推荐：珍珠季水手服穿搭推荐https://ds.163.com/feed/6adc445c41ead961916265bd/?utm_content=f_ma75.jl.jlctPT.top.vvmmbt&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助健忘说书人"
+     "v": "【荧光小菇】\n小贴士：旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务哦)\n地点：荧光小菇是生长在雨林的植物。\n特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。\n今日推荐：宴会节穿搭推荐合集https://ds.163.com/feed/6b23689b388ebf7598e3f479/?utm_content=f_ma75.jl.jlctPT.top.5mcycw&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇"
+    },
+    {
+     "t": "head",
+     "v": "📍 每日任务－帮助笨拙水手"
+    },
+    {
+     "t": "text",
+     "v": "【每日任务－帮助笨拙水手】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在藏宝岛礁找到笨拙水手　｜　笨拙水手在藏宝岛礁需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在藏宝岛礁找到笨拙水手；\n2、若旅人之前已收集过该先祖，任务会显示为：笨拙水手在藏宝岛礁需要帮助\n今日推荐：宴会节代币斗篷8套穿搭参考～https://ds.163.com/feed/6b2cb87f5ba6f344b72050e6/?utm_content=f_ma75.jl.jlctPT.top.ftcdg8&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助笨拙水手"
     },
     {
      "t": "head",
@@ -284,6 +298,33 @@
      "v": "存档源 sky-auto 表面上每天照常提交，但它的上游 KOL「Sky孤独旅人」已于 2026-06-30 宣布停止每日更新，图文从那天起就没变过。下面只保留与今日任务名称匹配的攻略和固定参考；季节蜡烛 / 大蜡烛 / 免费魔法等每天会变的内容已自动隐藏。"
     }
    ],
+   "src": "B"
+  },
+  {
+   "title": "🗂️ 任务二：收集30点烛火 0/30",
+   "blocks": [
+    {
+     "t": "note",
+     "v": "存档内容（素材 2026-06-30，与今日任务匹配），仅供参考"
+    },
+    {
+     "t": "text",
+     "v": "完成方法："
+    },
+    {
+     "t": "text",
+     "v": "1.领取任务"
+    },
+    {
+     "t": "text",
+     "v": "2.靠近地图当中 点燃的蜡烛上方的烛光/净化黑暗植物后的烛光 收集30滴即可"
+    },
+    {
+     "t": "img",
+     "v": "https://img.166.net/reunionpub/1_kol_20251006_904146ea633d7507084b73346fe1b462.png"
+    }
+   ],
+   "kind": "archive",
    "src": "B"
   },
   {
