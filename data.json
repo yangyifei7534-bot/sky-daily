@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01 10:50:05",
- "today": "2027-01-01",
+ "generated_at": "2027-01-02 02:50:54",
+ "today": "2027-01-02",
  "sources": [
   {
    "key": "A",
@@ -9,17 +9,19 @@
    "ok": true,
    "updated": "2027年01月01日 13:25:38",
    "content_date": "2027-01-01",
-   "error": ""
+   "error": "",
+   "stale": true
   },
   {
    "key": "C",
    "name": "9game 九游",
-   "url": "https://www.9game.cn/skygy/12336179.html",
-   "list_label": "《光·遇》1.1每日任务攻略！",
+   "url": "https://www.9game.cn/skygy/",
    "ok": true,
    "updated": null,
    "content_date": null,
-   "error": ""
+   "error": "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
+   "stale": true,
+   "reused": true
   },
   {
    "key": "B",
@@ -32,7 +34,11 @@
    "stale": true
   }
  ],
- "warnings": [],
+ "warnings": [
+  "9game 还没发布今天的图文（通常上午 10:30-11:20 发布）",
+  "SkyDailyInfo 的内容日期是 2027-01-01，不是今天",
+  "9game 九游 本次抓取失败，已沿用上次数据（时间未知），等下次运行自动恢复"
+ ],
  "sections": [
   {
    "title": "🎯 今日任务（清单）",
